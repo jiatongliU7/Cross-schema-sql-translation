@@ -1,0 +1,810 @@
+{
+  "schema_id": "schema_001147",
+  "candidate_tables": 95,
+  "questions": 10,
+  "variants": [
+    "verbose",
+    "spelling_grammar_mistakes"
+  ],
+  "device": "cpu",
+  "timing": {
+    "download_seconds": 0.7844339999974181,
+    "prepare_seconds": 0.038142959001561394,
+    "model_load_seconds": 0.43629287500152714,
+    "encode_tables_seconds": 0.13080691600043792,
+    "encode_questions_and_score_seconds": 0.07441191700127092,
+    "lexical_and_evaluation_seconds": 0.005777000002126442
+  },
+  "summary": {
+    "word_overlap/verbose": {
+      "mean_recall_at_5": 0.7416666666666666,
+      "all_tables_at_5": 0.5
+    },
+    "word_overlap/spelling_grammar_mistakes": {
+      "mean_recall_at_5": 0.6416666666666666,
+      "all_tables_at_5": 0.4
+    },
+    "existing_schema_mapping_checkpoint/verbose": {
+      "mean_recall_at_5": 0.6666666666666666,
+      "all_tables_at_5": 0.4
+    },
+    "existing_schema_mapping_checkpoint/spelling_grammar_mistakes": {
+      "mean_recall_at_5": 0.7166666666666666,
+      "all_tables_at_5": 0.5
+    }
+  },
+  "results": [
+    {
+      "question_id": "schema_001147_s3_q3_b69f4f3e92",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "I need to identify which employees have been assessed on the skill 'Object-Oriented Class Creation' and what their scores were; please join the skill catalog with the assessment records to return the skill name, the employee ID, the assessor ID, and the score for every assessment involving this specific competency.",
+      "gold_tables": [
+        "n_skill",
+        "zbp_skill_assessment"
+      ],
+      "top5": [
+        "zbp_skill_assessment",
+        "f_employee",
+        "g_employment_history",
+        "i_enrollment",
+        "n_skill"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s3_q3_b69f4f3e92",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "I need to identify which employees have been assessed on the skill 'Object-Oriented Class Creation' and what their scores were; please join the skill catalog with the assessment records to return the skill name, the employee ID, the assessor ID, and the score for every assessment involving this specific competency.",
+      "gold_tables": [
+        "n_skill",
+        "zbp_skill_assessment"
+      ],
+      "top5": [
+        "zbp_skill_assessment",
+        "o_employee_skill",
+        "zbl_employee_skill_level",
+        "zzz_employee_certification",
+        "zay_employee_skill_type"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s3_q3_b69f4f3e92",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "I need to know which employees been assessed on the skill 'Object-Oriented Class Creation' and what their scores were; plz join the skill catalog with the assessment records to return the skill name, employee ID, assessor ID, and score for every assessment invloving this specific competancy.",
+      "gold_tables": [
+        "n_skill",
+        "zbp_skill_assessment"
+      ],
+      "top5": [
+        "zbp_skill_assessment",
+        "f_employee",
+        "g_employment_history",
+        "i_enrollment",
+        "n_skill"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s3_q3_b69f4f3e92",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "I need to know which employees been assessed on the skill 'Object-Oriented Class Creation' and what their scores were; plz join the skill catalog with the assessment records to return the skill name, employee ID, assessor ID, and score for every assessment invloving this specific competancy.",
+      "gold_tables": [
+        "n_skill",
+        "zbp_skill_assessment"
+      ],
+      "top5": [
+        "zbp_skill_assessment",
+        "zbl_employee_skill_level",
+        "o_employee_skill",
+        "zzz_employee_certification",
+        "zay_employee_skill_type"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s3_q4_6e1249d688",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "I want to find out which employees have received a low score (less than 30) on any of the defined skills to flag them for remedial training; please join the skill and assessment tables to return the employee ID, the skill name, and the score for all assessments where the score is below 30, sorted by score ascending.",
+      "gold_tables": [
+        "n_skill",
+        "zbp_skill_assessment"
+      ],
+      "top5": [
+        "zbp_skill_assessment",
+        "zac_employee_dependent",
+        "zcw_training_attendance",
+        "f_employee",
+        "g_employment_history"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s3_q4_6e1249d688",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "I want to find out which employees have received a low score (less than 30) on any of the defined skills to flag them for remedial training; please join the skill and assessment tables to return the employee ID, the skill name, and the score for all assessments where the score is below 30, sorted by score ascending.",
+      "gold_tables": [
+        "n_skill",
+        "zbp_skill_assessment"
+      ],
+      "top5": [
+        "zbp_skill_assessment",
+        "zbl_employee_skill_level",
+        "zay_employee_skill_type",
+        "o_employee_skill",
+        "zzz_employee_certification"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s3_q4_6e1249d688",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "I wanna know wich employees got a low score (less than 30) on any defined skills to flag them for remedial training. Please join the skill and assessment tables to return the employee ID, the skill name, and the score for all assessmets where the score is below 30, sorted by score ascending.",
+      "gold_tables": [
+        "n_skill",
+        "zbp_skill_assessment"
+      ],
+      "top5": [
+        "zbp_skill_assessment",
+        "zcw_training_attendance",
+        "f_employee",
+        "g_employment_history",
+        "i_enrollment"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s3_q4_6e1249d688",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "I wanna know wich employees got a low score (less than 30) on any defined skills to flag them for remedial training. Please join the skill and assessment tables to return the employee ID, the skill name, and the score for all assessmets where the score is below 30, sorted by score ascending.",
+      "gold_tables": [
+        "n_skill",
+        "zbp_skill_assessment"
+      ],
+      "top5": [
+        "zay_employee_skill_type",
+        "zbp_skill_assessment",
+        "o_employee_skill",
+        "zbl_employee_skill_level",
+        "n_skill"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s0_q4_ffaafc86c8",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "### Simple",
+      "gold_tables": [
+        "l_project"
+      ],
+      "top5": [
+        "a_tbl",
+        "aa_job_position",
+        "aaa_document",
+        "b_tbl",
+        "bb_job_application"
+      ],
+      "recall_at_5": 0.0,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s0_q4_ffaafc86c8",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "### Simple",
+      "gold_tables": [
+        "l_project"
+      ],
+      "top5": [
+        "a_tbl",
+        "zbo_kpi_threshold",
+        "ss_access_perm",
+        "zbw_job_opening",
+        "zah_volunteer_hours"
+      ],
+      "recall_at_5": 0.0,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s0_q4_ffaafc86c8",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "keep it simpul and easy pls",
+      "gold_tables": [
+        "l_project"
+      ],
+      "top5": [
+        "a_tbl",
+        "aa_job_position",
+        "aaa_document",
+        "b_tbl",
+        "bb_job_application"
+      ],
+      "recall_at_5": 0.0,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s0_q4_ffaafc86c8",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "keep it simpul and easy pls",
+      "gold_tables": [
+        "l_project"
+      ],
+      "top5": [
+        "a_tbl",
+        "zad_emergency_contact",
+        "zbo_kpi_threshold",
+        "d_contact",
+        "zbrr_training_material"
+      ],
+      "recall_at_5": 0.0,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q5_343371c2f9",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "Retrieve the names of employees who have taken 'Study Leave' and have also submitted a project feedback for a project they are assigned to. Include the employee's name, the leave start date, and the feedback text.",
+      "gold_tables": [
+        "f_employee",
+        "k_leave",
+        "m_assignment",
+        "zbf_project_feedback"
+      ],
+      "top5": [
+        "zbf_project_feedback",
+        "g_employment_history",
+        "k_leave",
+        "nn_employee_kpi",
+        "pp_meeting_schedule"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q5_343371c2f9",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Retrieve the names of employees who have taken 'Study Leave' and have also submitted a project feedback for a project they are assigned to. Include the employee's name, the leave start date, and the feedback text.",
+      "gold_tables": [
+        "f_employee",
+        "k_leave",
+        "m_assignment",
+        "zbf_project_feedback"
+      ],
+      "top5": [
+        "zbf_project_feedback",
+        "xx_employee_feedback",
+        "k_leave",
+        "uu_leave_balance",
+        "ww_feedback_survey"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q5_343371c2f9",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "Get the names of empoyees who took 'Study Leave' and also submited project feedback for a project they are assigned to. Plz include the employee name, the leave start date, and the feedback text.",
+      "gold_tables": [
+        "f_employee",
+        "k_leave",
+        "m_assignment",
+        "zbf_project_feedback"
+      ],
+      "top5": [
+        "zbf_project_feedback",
+        "g_employment_history",
+        "k_leave",
+        "nn_employee_kpi",
+        "pp_meeting_schedule"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q5_343371c2f9",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Get the names of empoyees who took 'Study Leave' and also submited project feedback for a project they are assigned to. Plz include the employee name, the leave start date, and the feedback text.",
+      "gold_tables": [
+        "f_employee",
+        "k_leave",
+        "m_assignment",
+        "zbf_project_feedback"
+      ],
+      "top5": [
+        "zbf_project_feedback",
+        "xx_employee_feedback",
+        "ww_feedback_survey",
+        "k_leave",
+        "zbp_skill_assessment"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q1_9d2d36fdac",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "List the names of suppliers who have issued purchase orders for the project named 'Data Type Conversion Test'.",
+      "gold_tables": [
+        "kk_supplier",
+        "l_project",
+        "mm_purchase_order"
+      ],
+      "top5": [
+        "mm_purchase_order",
+        "jj_maintenance_request",
+        "k_leave",
+        "l_project",
+        "m_assignment"
+      ],
+      "recall_at_5": 0.6666666666666666,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q1_9d2d36fdac",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "List the names of suppliers who have issued purchase orders for the project named 'Data Type Conversion Test'.",
+      "gold_tables": [
+        "kk_supplier",
+        "l_project",
+        "mm_purchase_order"
+      ],
+      "top5": [
+        "kk_supplier",
+        "mm_purchase_order",
+        "zcz_employee_drug_test",
+        "p_equipment",
+        "t_vendor"
+      ],
+      "recall_at_5": 0.6666666666666666,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q1_9d2d36fdac",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "Plz list the names of suppliers who has issued purchse orders for the project named 'Data Type Conversion Test'.",
+      "gold_tables": [
+        "kk_supplier",
+        "l_project",
+        "mm_purchase_order"
+      ],
+      "top5": [
+        "jj_maintenance_request",
+        "k_leave",
+        "l_project",
+        "m_assignment",
+        "mm_purchase_order"
+      ],
+      "recall_at_5": 0.6666666666666666,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q1_9d2d36fdac",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Plz list the names of suppliers who has issued purchse orders for the project named 'Data Type Conversion Test'.",
+      "gold_tables": [
+        "kk_supplier",
+        "l_project",
+        "mm_purchase_order"
+      ],
+      "top5": [
+        "kk_supplier",
+        "zcz_employee_drug_test",
+        "mm_purchase_order",
+        "zzz_employee_certification",
+        "p_equipment"
+      ],
+      "recall_at_5": 0.6666666666666666,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s2_q0_1336c06cb1",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "Retrieve the full street address, city, and state for the contact person whose email address is 'corbett.bowler@testdb.com', so we can mail them the updated compliance handbook.",
+      "gold_tables": [
+        "c_address",
+        "d_contact"
+      ],
+      "top5": [
+        "c_address",
+        "d_contact",
+        "hh_candidate_profile",
+        "kk_supplier",
+        "t_vendor"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s2_q0_1336c06cb1",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Retrieve the full street address, city, and state for the contact person whose email address is 'corbett.bowler@testdb.com', so we can mail them the updated compliance handbook.",
+      "gold_tables": [
+        "c_address",
+        "d_contact"
+      ],
+      "top5": [
+        "c_address",
+        "zad_emergency_contact",
+        "d_contact",
+        "zdd_compliance_training",
+        "e_department"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s2_q0_1336c06cb1",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "Plz retrieve the ful street address, city, and state for the contact person whose email address is 'corbett.bowler@testdb.com', so we can mail them the updated compliance handbook.",
+      "gold_tables": [
+        "c_address",
+        "d_contact"
+      ],
+      "top5": [
+        "c_address",
+        "d_contact",
+        "hh_candidate_profile",
+        "kk_supplier",
+        "t_vendor"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s2_q0_1336c06cb1",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Plz retrieve the ful street address, city, and state for the contact person whose email address is 'corbett.bowler@testdb.com', so we can mail them the updated compliance handbook.",
+      "gold_tables": [
+        "c_address",
+        "d_contact"
+      ],
+      "top5": [
+        "zad_emergency_contact",
+        "c_address",
+        "d_contact",
+        "zdd_compliance_training",
+        "zzz_employee_certification"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s1_q2_e413c0bca0",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "Show the details of all maintenance requests that were completed in the year 2024, including the project name associated with each request.",
+      "gold_tables": [
+        "jj_maintenance_request",
+        "l_project"
+      ],
+      "top5": [
+        "jj_maintenance_request",
+        "l_project",
+        "zac_employee_dependent",
+        "zct_project_milestone",
+        "b_tbl"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s1_q2_e413c0bca0",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Show the details of all maintenance requests that were completed in the year 2024, including the project name associated with each request.",
+      "gold_tables": [
+        "jj_maintenance_request",
+        "l_project"
+      ],
+      "top5": [
+        "jj_maintenance_request",
+        "zct_project_milestone",
+        "zbk_task_assignment",
+        "l_project",
+        "y_benefits_package"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s1_q2_e413c0bca0",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "Show me the details on all maintance request thats were finished in 2024, includng the project name that go with each one.",
+      "gold_tables": [
+        "jj_maintenance_request",
+        "l_project"
+      ],
+      "top5": [
+        "jj_maintenance_request",
+        "l_project",
+        "zct_project_milestone",
+        "b_tbl",
+        "cc_travel_request"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s1_q2_e413c0bca0",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Show me the details on all maintance request thats were finished in 2024, includng the project name that go with each one.",
+      "gold_tables": [
+        "jj_maintenance_request",
+        "l_project"
+      ],
+      "top5": [
+        "l_project",
+        "jj_maintenance_request",
+        "zct_project_milestone",
+        "zbk_task_assignment",
+        "yy_budget_line"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s1_q3_b3798fed36",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "Find the names of employees who have a record in the employment history table for a company named 'CUBRID Corporation' and are currently assigned to a task that is 'IN_PROGRESS'. Include the task description and the name of the project the task belongs to.",
+      "gold_tables": [
+        "f_employee",
+        "g_employment_history",
+        "l_project",
+        "zbk_task_assignment"
+      ],
+      "top5": [
+        "g_employment_history",
+        "zae_company_event",
+        "zbk_task_assignment",
+        "l_project",
+        "ll_inventory_item"
+      ],
+      "recall_at_5": 0.75,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q3_b3798fed36",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Find the names of employees who have a record in the employment history table for a company named 'CUBRID Corporation' and are currently assigned to a task that is 'IN_PROGRESS'. Include the task description and the name of the project the task belongs to.",
+      "gold_tables": [
+        "f_employee",
+        "g_employment_history",
+        "l_project",
+        "zbk_task_assignment"
+      ],
+      "top5": [
+        "zbk_task_assignment",
+        "g_employment_history",
+        "zbs_employee_internship",
+        "zbh_employee_award",
+        "x_employee_program"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q3_b3798fed36",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "find the names of employes who have a record in the employment history table for a companys named 'CUBRID Corporation' and are currently assigned to a task that is 'IN_PROGRESS'. Include the task descryption and the name of the project the task belongs to.",
+      "gold_tables": [
+        "f_employee",
+        "g_employment_history",
+        "l_project",
+        "zbk_task_assignment"
+      ],
+      "top5": [
+        "g_employment_history",
+        "l_project",
+        "zac_employee_dependent",
+        "zbk_task_assignment",
+        "zct_project_milestone"
+      ],
+      "recall_at_5": 0.75,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s1_q3_b3798fed36",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "find the names of employes who have a record in the employment history table for a companys named 'CUBRID Corporation' and are currently assigned to a task that is 'IN_PROGRESS'. Include the task descryption and the name of the project the task belongs to.",
+      "gold_tables": [
+        "f_employee",
+        "g_employment_history",
+        "l_project",
+        "zbk_task_assignment"
+      ],
+      "top5": [
+        "zbk_task_assignment",
+        "g_employment_history",
+        "zbw_job_opening",
+        "zbs_employee_internship",
+        "zbl_employee_skill_level"
+      ],
+      "recall_at_5": 0.5,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s3_q0_f71af4e993",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "I need a straightforward list of all the technical competencies currently defined in our system so I can review the available categories for the upcoming review cycle; please provide the unique identifier and the full name for every skill recorded in our catalog.",
+      "gold_tables": [
+        "n_skill"
+      ],
+      "top5": [
+        "n_skill",
+        "zac_employee_dependent",
+        "a_tbl",
+        "b_tbl",
+        "e_department"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s3_q0_f71af4e993",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "I need a straightforward list of all the technical competencies currently defined in our system so I can review the available categories for the upcoming review cycle; please provide the unique identifier and the full name for every skill recorded in our catalog.",
+      "gold_tables": [
+        "n_skill"
+      ],
+      "top5": [
+        "n_skill",
+        "zax_skill_type",
+        "zbl_employee_skill_level",
+        "zay_employee_skill_type",
+        "zzz_employee_certification"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s3_q0_f71af4e993",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "I need a straight list of all teh technical competencies currently defined in our system so i can review the availible categories for the upcomming review cycle; plz provide the unique identifer and the full name for every skil recorded in our catalog.",
+      "gold_tables": [
+        "n_skill"
+      ],
+      "top5": [
+        "zac_employee_dependent",
+        "a_tbl",
+        "b_tbl",
+        "e_department",
+        "f_employee"
+      ],
+      "recall_at_5": 0.0,
+      "all_at_5": false
+    },
+    {
+      "question_id": "schema_001147_s3_q0_f71af4e993",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "I need a straight list of all teh technical competencies currently defined in our system so i can review the availible categories for the upcomming review cycle; plz provide the unique identifer and the full name for every skil recorded in our catalog.",
+      "gold_tables": [
+        "n_skill"
+      ],
+      "top5": [
+        "zbl_employee_skill_level",
+        "zzz_employee_certification",
+        "n_skill",
+        "zay_employee_skill_type",
+        "zax_skill_type"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s2_q3_ec7b8a27b1",
+      "variant": "verbose",
+      "method": "word_overlap",
+      "question": "Find the email addresses of all contacts who are associated with addresses located in the state of 'FL', so the regional manager can send out the Florida-specific safety updates.",
+      "gold_tables": [
+        "c_address",
+        "d_contact"
+      ],
+      "top5": [
+        "c_address",
+        "d_contact",
+        "zac_employee_dependent",
+        "a_tbl",
+        "aa_job_position"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s2_q3_ec7b8a27b1",
+      "variant": "verbose",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Find the email addresses of all contacts who are associated with addresses located in the state of 'FL', so the regional manager can send out the Florida-specific safety updates.",
+      "gold_tables": [
+        "c_address",
+        "d_contact"
+      ],
+      "top5": [
+        "zad_emergency_contact",
+        "d_contact",
+        "c_address",
+        "ff_disciplinary_action",
+        "jj_maintenance_request"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s2_q3_ec7b8a27b1",
+      "variant": "spelling_grammar_mistakes",
+      "method": "word_overlap",
+      "question": "Plz find the email adresses of all contacts that have addresses in the state of FL, so the regional manager can send out the Florida specific safety updates to them.",
+      "gold_tables": [
+        "c_address",
+        "d_contact"
+      ],
+      "top5": [
+        "c_address",
+        "d_contact",
+        "zac_employee_dependent",
+        "zcu_internal_transfer",
+        "zdb_employee_promotion"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    },
+    {
+      "question_id": "schema_001147_s2_q3_ec7b8a27b1",
+      "variant": "spelling_grammar_mistakes",
+      "method": "existing_schema_mapping_checkpoint",
+      "question": "Plz find the email adresses of all contacts that have addresses in the state of FL, so the regional manager can send out the Florida specific safety updates to them.",
+      "gold_tables": [
+        "c_address",
+        "d_contact"
+      ],
+      "top5": [
+        "zad_emergency_contact",
+        "d_contact",
+        "ff_disciplinary_action",
+        "c_address",
+        "jj_maintenance_request"
+      ],
+      "recall_at_5": 1.0,
+      "all_at_5": true
+    }
+  ]
+}
