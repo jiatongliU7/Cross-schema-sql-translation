@@ -1,0 +1,6 @@
+{
+  "invalid_verbose": 1637,
+  "duplicate_question_dropped": 539,
+  "schema_failures": 91,
+  "sql_failures": 210
+}

@@ -1,0 +1,1876 @@
+[
+  {
+    "question_id": "schema_011342_s3_q7_5d38dbeb13",
+    "schema_id": "schema_011342",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Find the total sum of payments made in the year 2022 for billing accounts that are associated with performance statistics having a duration greater than 100, requiring a complex join between payments, billing accounts, and performance statistics to correlate financial data with athletic performance metrics.",
+    "gold_tables": [
+      "angemeldete_statistik",
+      "bericht",
+      "zahlung"
+    ],
+    "candidate_count": 15,
+    "ranked_tables": [
+      {
+        "table": "statistic_jahr",
+        "score": 0.29248329997062683
+      },
+      {
+        "table": "angemeldete_statistik",
+        "score": 0.27042609453201294
+      },
+      {
+        "table": "statistic_monat",
+        "score": 0.26995325088500977
+      },
+      {
+        "table": "leistungs_statistik",
+        "score": 0.24670951068401337
+      },
+      {
+        "table": "bericht",
+        "score": 0.12676675617694855
+      },
+      {
+        "table": "dsb_mitglied",
+        "score": 0.12373138964176178
+      },
+      {
+        "table": "kurs_teilnahme",
+        "score": 0.11471263319253922
+      },
+      {
+        "table": "antrag",
+        "score": 0.0990888923406601
+      },
+      {
+        "table": "termin",
+        "score": 0.08829967677593231
+      },
+      {
+        "table": "leistungs_rollen",
+        "score": 0.08819956332445145
+      }
+    ],
+    "gold_ranks": {
+      "bericht": 5,
+      "zahlung": 13,
+      "angemeldete_statistik": 2
+    },
+    "recall_at_5": 0.6666666666666666,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_013305_s0_q5_a68f03da31",
+    "schema_id": "schema_013305",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "List the full names of applicants who are required to complete the 'Equipment Return Agreement' and have also enrolled in any training program, so we can coordinate their equipment handover with their training start dates.",
+    "gold_tables": [
+      "job_applicant_onsite_requirements",
+      "job_applicants",
+      "job_training_program_enrollments"
+    ],
+    "candidate_count": 157,
+    "ranked_tables": [
+      {
+        "table": "job_training_program_enrollments",
+        "score": 0.6864144802093506
+      },
+      {
+        "table": "job_applicants",
+        "score": 0.5256996750831604
+      },
+      {
+        "table": "job_applicant_training_records",
+        "score": 0.48358580470085144
+      },
+      {
+        "table": "job_applicant_safety_training_records",
+        "score": 0.42523863911628723
+      },
+      {
+        "table": "job_applicant_education_graduation_status",
+        "score": 0.35237085819244385
+      },
+      {
+        "table": "job_applicants_educations",
+        "score": 0.31060662865638733
+      },
+      {
+        "table": "job_applicants_references",
+        "score": 0.28346967697143555
+      },
+      {
+        "table": "job_applicant_early_retirement_eligibility",
+        "score": 0.282602459192276
+      },
+      {
+        "table": "job_applicant_reemployment_eligibility",
+        "score": 0.2658737599849701
+      },
+      {
+        "table": "job_applicant_internship_details",
+        "score": 0.2608482539653778
+      }
+    ],
+    "gold_ranks": {
+      "job_training_program_enrollments": 1,
+      "job_applicant_onsite_requirements": 11,
+      "job_applicants": 2
+    },
+    "recall_at_5": 0.6666666666666666,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_020638_s1_q0_3dd2d87b7b",
+    "schema_id": "schema_020638",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "I need to identify all data sources that are currently linked to a credential which is actively being tracked in our security logs; specifically, please list the data source names for any credential that has a record in the credential usage table, a rotation schedule in the rotation table, and an entry in the credential access log.",
+    "gold_tables": [
+      "databear_credential_access_log",
+      "databear_credential_rotation",
+      "databear_credential_usage",
+      "databear_data_source",
+      "databear_data_source_credential"
+    ],
+    "candidate_count": 120,
+    "ranked_tables": [
+      {
+        "table": "databear_credential_rotation",
+        "score": 0.6072690486907959
+      },
+      {
+        "table": "databear_data_source_credential",
+        "score": 0.5439699292182922
+      },
+      {
+        "table": "databear_key_rotation_schedule",
+        "score": 0.5269820094108582
+      },
+      {
+        "table": "databear_credential",
+        "score": 0.5053260326385498
+      },
+      {
+        "table": "databear_data_source",
+        "score": 0.45202916860580444
+      },
+      {
+        "table": "databear_user_credential_access",
+        "score": 0.42020517587661743
+      },
+      {
+        "table": "databear_credential_access_log",
+        "score": 0.4169389009475708
+      },
+      {
+        "table": "databear_credential_usage",
+        "score": 0.4020017087459564
+      },
+      {
+        "table": "databear_data_source_type",
+        "score": 0.34913235902786255
+      },
+      {
+        "table": "databear_role_data_access",
+        "score": 0.29833126068115234
+      }
+    ],
+    "gold_ranks": {
+      "databear_credential_access_log": 7,
+      "databear_data_source": 5,
+      "databear_credential_rotation": 1,
+      "databear_credential_usage": 8,
+      "databear_data_source_credential": 2
+    },
+    "recall_at_5": 0.6,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_017253_s0_q2_b89afe30a1",
+    "schema_id": "schema_017253",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Please return the request ID and the attribute ID for the record that is linked to the question 'ORCAS-Q-00016', requiring a join through the request table to ensure the data is consistent across all three tables.",
+    "gold_tables": [
+      "tab_av",
+      "tab_q",
+      "tab_r"
+    ],
+    "candidate_count": 58,
+    "ranked_tables": [
+      {
+        "table": "tab_ar",
+        "score": 0.20201332867145538
+      },
+      {
+        "table": "tab_aq",
+        "score": 0.2009468972682953
+      },
+      {
+        "table": "tab_as",
+        "score": 0.15541298687458038
+      },
+      {
+        "table": "tab_q",
+        "score": 0.1535993367433548
+      },
+      {
+        "table": "tab_o",
+        "score": 0.14583100378513336
+      },
+      {
+        "table": "tab_y",
+        "score": 0.13809169828891754
+      },
+      {
+        "table": "tab_x",
+        "score": 0.1372603327035904
+      },
+      {
+        "table": "tab_r",
+        "score": 0.1350976824760437
+      },
+      {
+        "table": "tab_i",
+        "score": 0.12321368604898453
+      },
+      {
+        "table": "tab_p",
+        "score": 0.11951090395450592
+      }
+    ],
+    "gold_ranks": {
+      "tab_q": 4,
+      "tab_r": 8,
+      "tab_av": 43
+    },
+    "recall_at_5": 0.3333333333333333,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_011111_s2_q4_d7d1372a42",
+    "schema_id": "schema_011111",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Identify the names of epidemiological signals where the most recent successful restoration attempt occurred, ensuring we can track which data streams have been recently validated for accuracy.",
+    "gold_tables": [
+      "dashboard_signal",
+      "signal_backup_configuration",
+      "signal_backup_restore_log"
+    ],
+    "candidate_count": 127,
+    "ranked_tables": [
+      {
+        "table": "signal_error_log",
+        "score": 0.38437125086784363
+      },
+      {
+        "table": "dashboard_signal",
+        "score": 0.38089466094970703
+      },
+      {
+        "table": "signal_data_source_monitoring",
+        "score": 0.3415951430797577
+      },
+      {
+        "table": "signal_backup_status_log",
+        "score": 0.33881837129592896
+      },
+      {
+        "table": "signal_data_validation_log",
+        "score": 0.3292257487773895
+      },
+      {
+        "table": "signal_backup_verification",
+        "score": 0.3213837742805481
+      },
+      {
+        "table": "signal_backup_verification_result",
+        "score": 0.2997525930404663
+      },
+      {
+        "table": "signal_data_lineage",
+        "score": 0.28836774826049805
+      },
+      {
+        "table": "signal_source_monitoring",
+        "score": 0.2828066051006317
+      },
+      {
+        "table": "signal_update_request",
+        "score": 0.28020989894866943
+      }
+    ],
+    "gold_ranks": {
+      "signal_backup_configuration": 20,
+      "dashboard_signal": 2,
+      "signal_backup_restore_log": 21
+    },
+    "recall_at_5": 0.3333333333333333,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_014011_s2_q6_4cb4347d72",
+    "schema_id": "schema_014011",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Generate a report showing the total payment amount made to each supplier, the count of their purchase orders, and the count of shipment exceptions they have encountered, sorted by the highest total payment, to evaluate supplier financial impact and reliability.",
+    "gold_tables": [
+      "proveedores",
+      "purchase_orders",
+      "registros_pago_proveedores",
+      "shipment_exceptions",
+      "supplier_shipments"
+    ],
+    "candidate_count": 157,
+    "ranked_tables": [
+      {
+        "table": "purchase_order_exceptions",
+        "score": 0.6087490320205688
+      },
+      {
+        "table": "purchase_orders",
+        "score": 0.5278273224830627
+      },
+      {
+        "table": "shipment_exceptions",
+        "score": 0.5213794708251953
+      },
+      {
+        "table": "delivery_exceptions",
+        "score": 0.46029117703437805
+      },
+      {
+        "table": "Orders",
+        "score": 0.43801936507225037
+      },
+      {
+        "table": "ventas",
+        "score": 0.40097007155418396
+      },
+      {
+        "table": "supplier_shipments",
+        "score": 0.40090835094451904
+      },
+      {
+        "table": "purchase_order_returns",
+        "score": 0.3912195563316345
+      },
+      {
+        "table": "purchase_order_items",
+        "score": 0.3776220679283142
+      },
+      {
+        "table": "supplier_payment_terms",
+        "score": 0.36042600870132446
+      }
+    ],
+    "gold_ranks": {
+      "supplier_shipments": 7,
+      "shipment_exceptions": 3,
+      "registros_pago_proveedores": 12,
+      "purchase_orders": 2,
+      "proveedores": 18
+    },
+    "recall_at_5": 0.4,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_014304_s0_q2_107fcd803c",
+    "schema_id": "schema_014304",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "To monitor the consistency of our processing metrics across all phases, please calculate the average processing score for the batches recorded in the Stage A, Stage B, and Stage C tables.",
+    "gold_tables": [
+      "treated_table_206",
+      "treated_table_342",
+      "treated_table_644"
+    ],
+    "candidate_count": 179,
+    "ranked_tables": [
+      {
+        "table": "test_table",
+        "score": 0.134185791015625
+      },
+      {
+        "table": "treated_table_231",
+        "score": 0.08075658977031708
+      },
+      {
+        "table": "treated_table_228",
+        "score": 0.07912030816078186
+      },
+      {
+        "table": "treated_table_211",
+        "score": 0.0738840103149414
+      },
+      {
+        "table": "treated_table_209",
+        "score": 0.07355690002441406
+      },
+      {
+        "table": "treated_table_226",
+        "score": 0.07121684402227402
+      },
+      {
+        "table": "treated_table_222",
+        "score": 0.06954635679721832
+      },
+      {
+        "table": "treated_table_235",
+        "score": 0.0682641938328743
+      },
+      {
+        "table": "treated_table_241",
+        "score": 0.06822460889816284
+      },
+      {
+        "table": "treated_table_229",
+        "score": 0.06640619784593582
+      }
+    ],
+    "gold_ranks": {
+      "treated_table_342": 82,
+      "treated_table_644": 71,
+      "treated_table_206": 18
+    },
+    "recall_at_5": 0.0,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_018917_s3_q6_1a85c4a58c",
+    "schema_id": "schema_018917",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Find the openId of users who have viewed their purchase history (in bookTrading_PurchaseHistoryView) and have also sent group messages (in bookTrading_GroupMessage). For each such user, calculate the difference between their total query times (from bookTrading_user) and their current today's query times, and return the openId, totalQueryTimes, todayQueryTimes, and the difference, ordered by the difference in descending order to highlight users with high overall activity but low recent activity.",
+    "gold_tables": [
+      "bookTrading_GroupMessage",
+      "bookTrading_PurchaseHistoryView",
+      "bookTrading_user"
+    ],
+    "candidate_count": 138,
+    "ranked_tables": [
+      {
+        "table": "bookTrading_MessageGroupMember",
+        "score": 0.49023574590682983
+      },
+      {
+        "table": "bookTrading_GroupMessage",
+        "score": 0.4877001643180847
+      },
+      {
+        "table": "bookTrading_PurchaseHistoryView",
+        "score": 0.4871147572994232
+      },
+      {
+        "table": "bookTrading_MessageGroup",
+        "score": 0.43326452374458313
+      },
+      {
+        "table": "bookTrading_UserMessage",
+        "score": 0.3933641314506531
+      },
+      {
+        "table": "bookTrading_ContentView",
+        "score": 0.3598499894142151
+      },
+      {
+        "table": "bookTrading_PaymentHistory",
+        "score": 0.3546507656574249
+      },
+      {
+        "table": "bookTrading_Message",
+        "score": 0.34971511363983154
+      },
+      {
+        "table": "bookTrading_UserEarnings",
+        "score": 0.3369169533252716
+      },
+      {
+        "table": "bookTrading_UserBookPurchase",
+        "score": 0.31708088517189026
+      }
+    ],
+    "gold_ranks": {
+      "bookTrading_GroupMessage": 2,
+      "bookTrading_PurchaseHistoryView": 3,
+      "bookTrading_user": 12
+    },
+    "recall_at_5": 0.6666666666666666,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_007552_s0_q4_ded5d021a6",
+    "schema_id": "schema_007552",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Calculate the total quantity of medication administered for each prescription ID, and list only those prescriptions where the total quantity administered exceeds 1 unit.",
+    "gold_tables": [
+      "administracao_medicamento"
+    ],
+    "candidate_count": 210,
+    "ranked_tables": [
+      {
+        "table": "medicamento",
+        "score": 0.37933602929115295
+      },
+      {
+        "table": "tipo_medicamento",
+        "score": 0.30993184447288513
+      },
+      {
+        "table": "Formacao_Adicional_Medico",
+        "score": 0.2967698276042938
+      },
+      {
+        "table": "lote_medicamento",
+        "score": 0.27615946531295776
+      },
+      {
+        "table": "service_packages",
+        "score": 0.2596128582954407
+      },
+      {
+        "table": "tolerancia_dose_medicamento",
+        "score": 0.25898098945617676
+      },
+      {
+        "table": "Licenca_Medico",
+        "score": 0.25558528304100037
+      },
+      {
+        "table": "fornecedor_medicamento",
+        "score": 0.25557103753089905
+      },
+      {
+        "table": "historico_preco_medicamento",
+        "score": 0.2539018988609314
+      },
+      {
+        "table": "suplemento_animal",
+        "score": 0.2534283399581909
+      }
+    ],
+    "gold_ranks": {
+      "administracao_medicamento": 52
+    },
+    "recall_at_5": 0.0,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_011365_s3_q3_25f5076f8b",
+    "schema_id": "schema_011365",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Identify the names of all music composers who have won a 'Grammy Award for Best Score Soundtrack' for any film, including the title of the film they won the award for.",
+    "gold_tables": [
+      "film_music_composer_awards",
+      "films",
+      "music_composers"
+    ],
+    "candidate_count": 222,
+    "ranked_tables": [
+      {
+        "table": "film_music_composer_awards",
+        "score": 0.544403076171875
+      },
+      {
+        "table": "music_composers",
+        "score": 0.5318991541862488
+      },
+      {
+        "table": "film_director_awards",
+        "score": 0.46349263191223145
+      },
+      {
+        "table": "film_awards",
+        "score": 0.4304051399230957
+      },
+      {
+        "table": "film_soundtrack_songs",
+        "score": 0.4178902208805084
+      },
+      {
+        "table": "film_actor_awards",
+        "score": 0.38863834738731384
+      },
+      {
+        "table": "literature_award_recipients",
+        "score": 0.37589603662490845
+      },
+      {
+        "table": "films",
+        "score": 0.3130877912044525
+      },
+      {
+        "table": "film_directors",
+        "score": 0.29876065254211426
+      },
+      {
+        "table": "film_soundtrack_compilers",
+        "score": 0.29176390171051025
+      }
+    ],
+    "gold_ranks": {
+      "films": 8,
+      "film_music_composer_awards": 1,
+      "music_composers": 2
+    },
+    "recall_at_5": 0.6666666666666666,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_006261_s0_q4_76632326a3",
+    "schema_id": "schema_006261",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Find the carrier name and the encryption key for the message with ID 10, requiring a join between the public_message and public_message_encrypt tables to combine the shipping details with the security data.",
+    "gold_tables": [
+      "public_message",
+      "public_message_encrypt"
+    ],
+    "candidate_count": 236,
+    "ranked_tables": [
+      {
+        "table": "public_message_encrypt",
+        "score": 0.6587437987327576
+      },
+      {
+        "table": "public_message_encryption",
+        "score": 0.5921196937561035
+      },
+      {
+        "table": "public_message_decrypt",
+        "score": 0.5067189931869507
+      },
+      {
+        "table": "public_message_encrypt_log",
+        "score": 0.45623424649238586
+      },
+      {
+        "table": "public_message_encrypt_status",
+        "score": 0.4485955238342285
+      },
+      {
+        "table": "public_message",
+        "score": 0.39423227310180664
+      },
+      {
+        "table": "public_message_decrypt_log",
+        "score": 0.38699212670326233
+      },
+      {
+        "table": "public_message_content",
+        "score": 0.3858012855052948
+      },
+      {
+        "table": "public_message_encrypt_key",
+        "score": 0.37452077865600586
+      },
+      {
+        "table": "public_route_encrypt",
+        "score": 0.37113991379737854
+      }
+    ],
+    "gold_ranks": {
+      "public_message_encrypt": 1,
+      "public_message": 6
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_004199_s3_q1_9eac1be8b5",
+    "schema_id": "schema_004199",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "List all the descriptive metadata strings associated with operational geometric objects, as these texts explain the specific indexing or validation strategies applied to different parts of the spatial network.",
+    "gold_tables": [
+      "O"
+    ],
+    "candidate_count": 120,
+    "ranked_tables": [
+      {
+        "table": "F",
+        "score": 0.367459774017334
+      },
+      {
+        "table": "R",
+        "score": 0.338325560092926
+      },
+      {
+        "table": "D",
+        "score": 0.32701876759529114
+      },
+      {
+        "table": "Z",
+        "score": 0.3204808533191681
+      },
+      {
+        "table": "FF",
+        "score": 0.31145939230918884
+      },
+      {
+        "table": "WAAttr",
+        "score": 0.3033660650253296
+      },
+      {
+        "table": "O",
+        "score": 0.29882076382637024
+      },
+      {
+        "table": "RA",
+        "score": 0.29122278094291687
+      },
+      {
+        "table": "WA",
+        "score": 0.2904837131500244
+      },
+      {
+        "table": "ZA",
+        "score": 0.28306707739830017
+      }
+    ],
+    "gold_ranks": {
+      "O": 7
+    },
+    "recall_at_5": 0.0,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_012758_s3_q4_a92e41dd60",
+    "schema_id": "schema_012758",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Find the names and locations of users who have enabled 'push_notification' channels in their notification settings and have logged in successfully at least once.",
+    "gold_tables": [
+      "login_attempts_audit",
+      "notification_settings",
+      "user_profiles",
+      "users"
+    ],
+    "candidate_count": 148,
+    "ranked_tables": [
+      {
+        "table": "notification_settings",
+        "score": 0.7356095910072327
+      },
+      {
+        "table": "users",
+        "score": 0.5642249584197998
+      },
+      {
+        "table": "user_otp_secrets",
+        "score": 0.4345780909061432
+      },
+      {
+        "table": "user_profiles",
+        "score": 0.4196995496749878
+      },
+      {
+        "table": "user_notification_preferences",
+        "score": 0.39599889516830444
+      },
+      {
+        "table": "user_mfa",
+        "score": 0.39469656348228455
+      },
+      {
+        "table": "user_notification_opt_outs",
+        "score": 0.3328975439071655
+      },
+      {
+        "table": "user_devices",
+        "score": 0.28597918152809143
+      },
+      {
+        "table": "persistent_logins",
+        "score": 0.2821287512779236
+      },
+      {
+        "table": "user_notification_history",
+        "score": 0.2791896462440491
+      }
+    ],
+    "gold_ranks": {
+      "notification_settings": 1,
+      "users": 2,
+      "login_attempts_audit": 60,
+      "user_profiles": 4
+    },
+    "recall_at_5": 0.75,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_002057_s2_q7_b50241a984",
+    "schema_id": "schema_002057",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Find the names of employees who have participated in more than one training session (as indicated by the monitoring table) but have not yet achieved a 'Lulus' (Passed) status in any of those sessions, including their current job titles.",
+    "gold_tables": [
+      "karyawan",
+      "monitoring_pelatihan",
+      "penilaian_pelatihan"
+    ],
+    "candidate_count": 168,
+    "ranked_tables": [
+      {
+        "table": "hrd",
+        "score": 0.5559420585632324
+      },
+      {
+        "table": "karyawan",
+        "score": 0.49545609951019287
+      },
+      {
+        "table": "izin_khusus",
+        "score": 0.4661214053630829
+      },
+      {
+        "table": "penilaian_pelatihan",
+        "score": 0.4332346022129059
+      },
+      {
+        "table": "training",
+        "score": 0.42960354685783386
+      },
+      {
+        "table": "karyawan_keterampilan",
+        "score": 0.41408514976501465
+      },
+      {
+        "table": "kehadiran",
+        "score": 0.41097328066825867
+      },
+      {
+        "table": "cuti",
+        "score": 0.3940317630767822
+      },
+      {
+        "table": "penghargaan",
+        "score": 0.3930712342262268
+      },
+      {
+        "table": "karyawan_training",
+        "score": 0.37539830803871155
+      }
+    ],
+    "gold_ranks": {
+      "monitoring_pelatihan": 19,
+      "karyawan": 2,
+      "penilaian_pelatihan": 4
+    },
+    "recall_at_5": 0.6666666666666666,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_020434_s3_q3_7292314ea2",
+    "schema_id": "schema_020434",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Identify the news articles that mention the word 'Security' in their title or body, as this helps customers verify if they need to update their passwords.",
+    "gold_tables": [
+      "berita_akun"
+    ],
+    "candidate_count": 68,
+    "ranked_tables": [
+      {
+        "table": "alamat",
+        "score": 0.4326610565185547
+      },
+      {
+        "table": "akun",
+        "score": 0.3798190653324127
+      },
+      {
+        "table": "pajak",
+        "score": 0.3266770839691162
+      },
+      {
+        "table": "diskon",
+        "score": 0.282414048910141
+      },
+      {
+        "table": "kritik",
+        "score": 0.27788007259368896
+      },
+      {
+        "table": "izin_pengguna",
+        "score": 0.2550671398639679
+      },
+      {
+        "table": "sesi_pengguna",
+        "score": 0.25130343437194824
+      },
+      {
+        "table": "banner",
+        "score": 0.2367289662361145
+      },
+      {
+        "table": "produk",
+        "score": 0.17436917126178741
+      },
+      {
+        "table": "versi_aplikasi",
+        "score": 0.16755862534046173
+      }
+    ],
+    "gold_ranks": {
+      "berita_akun": 12
+    },
+    "recall_at_5": 0.0,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_005222_s1_q7_4fea47fc89",
+    "schema_id": "schema_005222",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Identify the usernames of employees who are department managers, have user accounts, have been assigned equipment, and have worked on projects, such that the total number of projects they have worked on is strictly greater than the total number of equipment assignments they have received.",
+    "gold_tables": [
+      "dept_manager",
+      "employee_equipment",
+      "project_assignments",
+      "user_accounts"
+    ],
+    "candidate_count": 43,
+    "ranked_tables": [
+      {
+        "table": "user_accounts",
+        "score": 0.5706806182861328
+      },
+      {
+        "table": "employees",
+        "score": 0.5120371580123901
+      },
+      {
+        "table": "employee_equipment",
+        "score": 0.487029492855072
+      },
+      {
+        "table": "project_assignments",
+        "score": 0.4449063539505005
+      },
+      {
+        "table": "equipment",
+        "score": 0.4423587918281555
+      },
+      {
+        "table": "projects",
+        "score": 0.38747233152389526
+      },
+      {
+        "table": "dept_manager",
+        "score": 0.2584323287010193
+      },
+      {
+        "table": "dept_emp",
+        "score": 0.22532962262630463
+      },
+      {
+        "table": "employee_addresses",
+        "score": 0.22080980241298676
+      },
+      {
+        "table": "login_attempts",
+        "score": 0.17163828015327454
+      }
+    ],
+    "gold_ranks": {
+      "project_assignments": 4,
+      "employee_equipment": 3,
+      "user_accounts": 1,
+      "dept_manager": 7
+    },
+    "recall_at_5": 0.75,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_021261_s3_q4_5475078226",
+    "schema_id": "schema_021261",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Find the CVE identifiers and their descriptions for all vulnerabilities that are categorized under category ID 10, and include the proof-of-concept link for each to see if there are active exploits available for these specific categories.",
+    "gold_tables": [
+      "VulnerabilityPocDetails",
+      "vulnerability",
+      "vulnerabilityCategoryMapping"
+    ],
+    "candidate_count": 345,
+    "ranked_tables": [
+      {
+        "table": "vulnerabilityTrendCategory",
+        "score": 0.6863042116165161
+      },
+      {
+        "table": "vulnerabilityCategoryMapping",
+        "score": 0.6853114366531372
+      },
+      {
+        "table": "vulnerabilityImpactCategory",
+        "score": 0.6821117997169495
+      },
+      {
+        "table": "threatIntelligenceCategory",
+        "score": 0.589623212814331
+      },
+      {
+        "table": "vulnerabilityType",
+        "score": 0.5869816541671753
+      },
+      {
+        "table": "policyRuleCategory",
+        "score": 0.5375638604164124
+      },
+      {
+        "table": "riskFactorCategory",
+        "score": 0.502646267414093
+      },
+      {
+        "table": "vulnerability",
+        "score": 0.45735272765159607
+      },
+      {
+        "table": "vulnerabilityCampaign",
+        "score": 0.4437870979309082
+      },
+      {
+        "table": "vulnerabilityControlAssociation",
+        "score": 0.43739235401153564
+      }
+    ],
+    "gold_ranks": {
+      "vulnerability": 8,
+      "vulnerabilityCategoryMapping": 2,
+      "VulnerabilityPocDetails": 11
+    },
+    "recall_at_5": 0.3333333333333333,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_003283_s0_q6_61acba6bbe",
+    "schema_id": "schema_003283",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "For each supplier, calculate the average received quantity of all ingredients they have supplied, but only include suppliers who have had at least one ingredient receiving log associated with an event type 'CI_PIPELINE_INTERRUPTED' in the event log table (assuming a hypothetical link via store_id or system context, or more realistically: find suppliers who have had receiving logs that are linked to ingredients that were part of a receiving overrun, and for those suppliers, list the supplier name, the ingredient name, and the overrun quantity, sorted by the highest overrun quantity first). Note: To strictly use all tables, we can frame it as: Find all suppliers who have had ingredient overruns, and for each such supplier, list the ingredient name, the overrun quantity, and the host name of the server that processed the external exception for that specific receiving log, filtering for exceptions shipped via 'RAIL'.",
+    "gold_tables": [
+      "INGREDIENT",
+      "INGREDIENT_RECEIVE_EXCEPTION_EXTERN",
+      "INGREDIENT_RECEIVING_LOG",
+      "INGREDIENT_RECEIVING_OVERRUN",
+      "SUPPLIER"
+    ],
+    "candidate_count": 239,
+    "ranked_tables": [
+      {
+        "table": "INGREDIENT_RECEIVE_EXCEPTION_EXTERN",
+        "score": 0.5817111730575562
+      },
+      {
+        "table": "INGREDIENT_RECEIVING_OVERRUN",
+        "score": 0.4435102045536041
+      },
+      {
+        "table": "INGREDIENT_RECEIVING_LOG",
+        "score": 0.38969185948371887
+      },
+      {
+        "table": "INVENTORY_AUDIT_EXCEPTION",
+        "score": 0.3719199001789093
+      },
+      {
+        "table": "SUPPLIER",
+        "score": 0.36650827527046204
+      },
+      {
+        "table": "INGREDIENT_SUPPLIER",
+        "score": 0.3533459007740021
+      },
+      {
+        "table": "EVENT_LOG",
+        "score": 0.3519262671470642
+      },
+      {
+        "table": "INVENTORY_AUDIT_EXCEPTION_EXTERN",
+        "score": 0.34408190846443176
+      },
+      {
+        "table": "INGREDIENT_SOURCING_LOG",
+        "score": 0.3165552020072937
+      },
+      {
+        "table": "INGREDIENT",
+        "score": 0.27912721037864685
+      }
+    ],
+    "gold_ranks": {
+      "SUPPLIER": 5,
+      "INGREDIENT": 10,
+      "INGREDIENT_RECEIVING_OVERRUN": 2,
+      "INGREDIENT_RECEIVING_LOG": 3,
+      "INGREDIENT_RECEIVE_EXCEPTION_EXTERN": 1
+    },
+    "recall_at_5": 0.8,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_019556_s2_q3_a8825e9c5a",
+    "schema_id": "schema_019556",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Find the IP address and operating system of all devices that have had at least one software update result recorded as 'Descarga fallida', and join this with their usage statistics to show the total number of times they were used in the 'Auditoría de Accesos' category.",
+    "gold_tables": [
+      "device_software_updates",
+      "device_usage_statistics",
+      "dispositivos_usuario"
+    ],
+    "candidate_count": 112,
+    "ranked_tables": [
+      {
+        "table": "device_usage_statistics",
+        "score": 0.6191821098327637
+      },
+      {
+        "table": "device_repair_categories",
+        "score": 0.33451205492019653
+      },
+      {
+        "table": "device_logs",
+        "score": 0.32878226041793823
+      },
+      {
+        "table": "device_software_updates",
+        "score": 0.323499858379364
+      },
+      {
+        "table": "alertas_categoria_usuario",
+        "score": 0.3172028958797455
+      },
+      {
+        "table": "categorias_noticias",
+        "score": 0.31715378165245056
+      },
+      {
+        "table": "alertas_categoria",
+        "score": 0.29853904247283936
+      },
+      {
+        "table": "device_access",
+        "score": 0.2945227324962616
+      },
+      {
+        "table": "noticias_categoria",
+        "score": 0.2824939489364624
+      },
+      {
+        "table": "datos_biometrico_registro_categoria",
+        "score": 0.2812659442424774
+      }
+    ],
+    "gold_ranks": {
+      "dispositivos_usuario": 16,
+      "device_usage_statistics": 1,
+      "device_software_updates": 4
+    },
+    "recall_at_5": 0.6666666666666666,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_003995_s2_q5_c419a92a56",
+    "schema_id": "schema_003995",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Determine which employees have both an incident report and an ethical violation record, and list their names along with the total hours they worked in the week 'Minggu 29 Tahun 2024' if available.",
+    "gold_tables": [
+      "tb_insiden",
+      "tb_karyawan",
+      "tb_pelanggaran_kode_etik",
+      "tb_rekam_absensi_mingguan"
+    ],
+    "candidate_count": 104,
+    "ranked_tables": [
+      {
+        "table": "tb_karyawan",
+        "score": 0.38466787338256836
+      },
+      {
+        "table": "user",
+        "score": 0.348050981760025
+      },
+      {
+        "table": "tb_kriteria",
+        "score": 0.34300491213798523
+      },
+      {
+        "table": "tb_pelatihan_perusahaan",
+        "score": 0.31281858682632446
+      },
+      {
+        "table": "tb_ijazah",
+        "score": 0.31188279390335083
+      },
+      {
+        "table": "tb_pelatihan_diminta",
+        "score": 0.2803637683391571
+      },
+      {
+        "table": "tb_pengajuan_cuti_tahunan",
+        "score": 0.26754599809646606
+      },
+      {
+        "table": "tb_pengajuan_cuti_khusus",
+        "score": 0.22918865084648132
+      },
+      {
+        "table": "tb_permintaan_peminjaman",
+        "score": 0.22206290066242218
+      },
+      {
+        "table": "tb_absen_harian",
+        "score": 0.21677272021770477
+      }
+    ],
+    "gold_ranks": {
+      "tb_rekam_absensi_mingguan": 69,
+      "tb_karyawan": 1,
+      "tb_insiden": 67,
+      "tb_pelanggaran_kode_etik": 35
+    },
+    "recall_at_5": 0.25,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_008093_s1_q7_1523d4073f",
+    "schema_id": "schema_008093",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Generate a comprehensive report that lists all users who have both active API integrations and multiple device preferences, showing their username, the count of active integrations, the count of device preferences, and the most recent inflation rate recorded in the system, sorted by the number of device preferences in descending order.",
+    "gold_tables": [
+      "indicadores_inflacion",
+      "usuarios_integraciones_api",
+      "usuarios_preferencias_dispositivo",
+      "usuarios_registro"
+    ],
+    "candidate_count": 157,
+    "ranked_tables": [
+      {
+        "table": "usuarios_integraciones_api",
+        "score": 0.45196595788002014
+      },
+      {
+        "table": "tabla_usuario_api_registro",
+        "score": 0.40012940764427185
+      },
+      {
+        "table": "usuarios_preferencias_moneda",
+        "score": 0.39156416058540344
+      },
+      {
+        "table": "usuarios_registro",
+        "score": 0.3843941390514374
+      },
+      {
+        "table": "usuarios_preferencias_dispositivo",
+        "score": 0.3563576340675354
+      },
+      {
+        "table": "logs_acceso_api",
+        "score": 0.3508583903312683
+      },
+      {
+        "table": "usuarios_preferencias_dominios",
+        "score": 0.34644952416419983
+      },
+      {
+        "table": "usuarios_preferencias_notificacion",
+        "score": 0.33849698305130005
+      },
+      {
+        "table": "usuarios_intentos_acceso",
+        "score": 0.33158180117607117
+      },
+      {
+        "table": "usuarios_tokens_acceso",
+        "score": 0.29794633388519287
+      }
+    ],
+    "gold_ranks": {
+      "usuarios_integraciones_api": 1,
+      "usuarios_registro": 4,
+      "usuarios_preferencias_dispositivo": 5,
+      "indicadores_inflacion": 51
+    },
+    "recall_at_5": 0.75,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_015733_s1_q7_8e2c04f0da",
+    "schema_id": "schema_015733",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "For each account that has an active credit card billing detail, calculate the total maintenance cost in cents incurred by contractors associated with contacts linked to that account, and return the account ID, account name, and total maintenance cost, sorted by cost descending.",
+    "gold_tables": [
+      "OPENBILL_ACCOUNTS",
+      "OPENBILL_CONTACTS",
+      "OPENBILL_CREDIT_CARD_BILLING_DETAILS",
+      "OPENBILL_PROPERTY_MANAGEMENT_LOGS"
+    ],
+    "candidate_count": 192,
+    "ranked_tables": [
+      {
+        "table": "OPENBILL_CONTACTS",
+        "score": 0.5686809420585632
+      },
+      {
+        "table": "OPENBILL_CREDIT_LINES",
+        "score": 0.5015748143196106
+      },
+      {
+        "table": "OPENBILL_ACCOUNTS",
+        "score": 0.489244282245636
+      },
+      {
+        "table": "OPENBILL_CREDIT_CARD_BILLING_DETAILS",
+        "score": 0.41417139768600464
+      },
+      {
+        "table": "OPENBILL_USERS",
+        "score": 0.40635907649993896
+      },
+      {
+        "table": "OPENBILL_CONTACT_ADDRESSES",
+        "score": 0.3697045147418976
+      },
+      {
+        "table": "OPENBILL_RECURRING_BILLING",
+        "score": 0.3118070065975189
+      },
+      {
+        "table": "OPENBILL_CREDIT_LINE_UTILIZATION",
+        "score": 0.28158077597618103
+      },
+      {
+        "table": "OPENBILL_CREDIT_CARD_TRANSACTIONS",
+        "score": 0.27676910161972046
+      },
+      {
+        "table": "OPENBILL_CONSOLIDATED_STATEMENTS",
+        "score": 0.2603289484977722
+      }
+    ],
+    "gold_ranks": {
+      "OPENBILL_ACCOUNTS": 3,
+      "OPENBILL_CONTACTS": 1,
+      "OPENBILL_CREDIT_CARD_BILLING_DETAILS": 4,
+      "OPENBILL_PROPERTY_MANAGEMENT_LOGS": 18
+    },
+    "recall_at_5": 0.75,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_014011_s2_q7_39e1d731f0",
+    "schema_id": "schema_014011",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "For each supplier who has had a shipment exception resolved with the word 'audit' in the resolution text, calculate their average payment amount and the number of days between their earliest purchase order request date and their latest shipment date, providing a comprehensive view of their operational timeline and financial history.",
+    "gold_tables": [
+      "proveedores",
+      "purchase_orders",
+      "registros_pago_proveedores",
+      "shipment_exceptions",
+      "supplier_shipments"
+    ],
+    "candidate_count": 157,
+    "ranked_tables": [
+      {
+        "table": "purchase_orders",
+        "score": 0.5582669973373413
+      },
+      {
+        "table": "shipment_exceptions",
+        "score": 0.5230156183242798
+      },
+      {
+        "table": "purchase_order_exceptions",
+        "score": 0.5024930834770203
+      },
+      {
+        "table": "delivery_exceptions",
+        "score": 0.466157466173172
+      },
+      {
+        "table": "supplier_shipments",
+        "score": 0.3920932710170746
+      },
+      {
+        "table": "Orders",
+        "score": 0.3714200258255005
+      },
+      {
+        "table": "ventas",
+        "score": 0.36736780405044556
+      },
+      {
+        "table": "purchase_order_returns",
+        "score": 0.32846692204475403
+      },
+      {
+        "table": "supplier_payment_terms",
+        "score": 0.31071266531944275
+      },
+      {
+        "table": "quality_issues",
+        "score": 0.31052136421203613
+      }
+    ],
+    "gold_ranks": {
+      "supplier_shipments": 5,
+      "shipment_exceptions": 2,
+      "registros_pago_proveedores": 14,
+      "purchase_orders": 1,
+      "proveedores": 15
+    },
+    "recall_at_5": 0.6,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_015996_s3_q7_236877ac79",
+    "schema_id": "schema_015996",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Retrieve the details of all unresolved security threats detected by 'IP Reputation Service Integration', and join this with session usage data to find the session alias that had the highest CPU usage during the time frame when these threats were active, helping to correlate resource spikes with security incidents.",
+    "gold_tables": [
+      "continuity_slider_usage",
+      "continuity_threat_intelligence"
+    ],
+    "candidate_count": 255,
+    "ranked_tables": [
+      {
+        "table": "continuity_authentication_sessions",
+        "score": 0.6322365999221802
+      },
+      {
+        "table": "continuity_slider_sessions",
+        "score": 0.547095775604248
+      },
+      {
+        "table": "continuity_sessions",
+        "score": 0.47904035449028015
+      },
+      {
+        "table": "continuity_slider_usage",
+        "score": 0.4685753881931305
+      },
+      {
+        "table": "continuity_session_context",
+        "score": 0.45487016439437866
+      },
+      {
+        "table": "continuity_session_tokens",
+        "score": 0.4538213014602661
+      },
+      {
+        "table": "continuity_sessions_extras",
+        "score": 0.4434370994567871
+      },
+      {
+        "table": "continuity_authentication",
+        "score": 0.29066231846809387
+      },
+      {
+        "table": "continuity_threat_intelligence",
+        "score": 0.2888602018356323
+      },
+      {
+        "table": "continuity_security_threat",
+        "score": 0.2736312448978424
+      }
+    ],
+    "gold_ranks": {
+      "continuity_slider_usage": 4,
+      "continuity_threat_intelligence": 9
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_011805_s3_q7_469affe116",
+    "schema_id": "schema_011805",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Identify persons who have an emergency contact with the relationship 'Sibling' and have also received a refund for a training course. For each such person, provide their first name, last name, the name of their sibling contact, and the total amount refunded across all their training courses.",
+    "gold_tables": [
+      "layer1_per_emergency_contact",
+      "layer1_per_person",
+      "layer1_per_training_course",
+      "layer1_per_training_refund"
+    ],
+    "candidate_count": 89,
+    "ranked_tables": [
+      {
+        "table": "layer1_per_emergency_contactv2",
+        "score": 0.5687108039855957
+      },
+      {
+        "table": "layer1_per_emergency_contact",
+        "score": 0.5647337436676025
+      },
+      {
+        "table": "layer1_per_training_refund",
+        "score": 0.43196138739585876
+      },
+      {
+        "table": "layer1_per_training",
+        "score": 0.39641839265823364
+      },
+      {
+        "table": "layer1_con_contact",
+        "score": 0.39544785022735596
+      },
+      {
+        "table": "layer1_per_person_relationship",
+        "score": 0.37848177552223206
+      },
+      {
+        "table": "layer1_per_training_course",
+        "score": 0.3718670904636383
+      },
+      {
+        "table": "layer1_per_person",
+        "score": 0.3436603248119354
+      },
+      {
+        "table": "layer1_per_compliance_training",
+        "score": 0.3380843698978424
+      },
+      {
+        "table": "layer1_con_email",
+        "score": 0.30161795020103455
+      }
+    ],
+    "gold_ranks": {
+      "layer1_per_training_refund": 3,
+      "layer1_per_training_course": 7,
+      "layer1_per_person": 8,
+      "layer1_per_emergency_contact": 2
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_006261_s0_q5_f88bb46360",
+    "schema_id": "schema_006261",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Calculate the total number of messages that have been encrypted, by counting the records in the public_message_encrypt table and ensuring they correspond to valid entries in the public_message table via a JOIN.",
+    "gold_tables": [
+      "public_message",
+      "public_message_encrypt"
+    ],
+    "candidate_count": 236,
+    "ranked_tables": [
+      {
+        "table": "public_message_encrypt",
+        "score": 0.692612886428833
+      },
+      {
+        "table": "public_message_decrypt",
+        "score": 0.618563175201416
+      },
+      {
+        "table": "public_message_encryption",
+        "score": 0.6001306176185608
+      },
+      {
+        "table": "public_message_encrypt_log",
+        "score": 0.5926425457000732
+      },
+      {
+        "table": "public_message_decrypt_log",
+        "score": 0.535376250743866
+      },
+      {
+        "table": "public_message_encrypt_status",
+        "score": 0.5292894840240479
+      },
+      {
+        "table": "public_message_encrypt_key",
+        "score": 0.5148199796676636
+      },
+      {
+        "table": "public_message_content",
+        "score": 0.5072349905967712
+      },
+      {
+        "table": "public_message_decrypt_status",
+        "score": 0.46665698289871216
+      },
+      {
+        "table": "public_message",
+        "score": 0.44989028573036194
+      }
+    ],
+    "gold_ranks": {
+      "public_message_encrypt": 1,
+      "public_message": 10
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_021322_s1_q3_f86caf3008",
+    "schema_id": "schema_021322",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "For each backup that has a user status of 'FAILED_BACKUP', calculate the average file count across all its catalog entries, retrieve its priority level, and join this with the product forecast table to show the total quantity of all products.",
+    "gold_tables": [
+      "backup_catalog_entries",
+      "backup_priority",
+      "backup_user_status",
+      "snapshot_product_forecast"
+    ],
+    "candidate_count": 173,
+    "ranked_tables": [
+      {
+        "table": "snapshot_product_forecast",
+        "score": 0.5855473875999451
+      },
+      {
+        "table": "backup_priority",
+        "score": 0.5003004670143127
+      },
+      {
+        "table": "backup_catalog_entries",
+        "score": 0.44133061170578003
+      },
+      {
+        "table": "failed_backup_user",
+        "score": 0.4301440119743347
+      },
+      {
+        "table": "user_backup_schedule",
+        "score": 0.41550058126449585
+      },
+      {
+        "table": "backup_user_status",
+        "score": 0.4132331311702728
+      },
+      {
+        "table": "automatic_backups",
+        "score": 0.40392276644706726
+      },
+      {
+        "table": "project_product",
+        "score": 0.4036896526813507
+      },
+      {
+        "table": "snapshot_product",
+        "score": 0.3997706472873688
+      },
+      {
+        "table": "backup_after",
+        "score": 0.39396992325782776
+      }
+    ],
+    "gold_ranks": {
+      "backup_catalog_entries": 3,
+      "backup_priority": 2,
+      "snapshot_product_forecast": 1,
+      "backup_user_status": 6
+    },
+    "recall_at_5": 0.75,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_020617_s1_q6_879b53dfd2",
+    "schema_id": "schema_020617",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Identify the table names and their retention periods for tables that have access logs updated after November 1, 2023, and are stored in subdirectories.",
+    "gold_tables": [
+      "SDS",
+      "TBLS"
+    ],
+    "candidate_count": 58,
+    "ranked_tables": [
+      {
+        "table": "TBLS",
+        "score": 0.5864185690879822
+      },
+      {
+        "table": "TABLE_USAGE_STATS",
+        "score": 0.39431536197662354
+      },
+      {
+        "table": "LOBS",
+        "score": 0.3202674090862274
+      },
+      {
+        "table": "DBS",
+        "score": 0.2879312038421631
+      },
+      {
+        "table": "CDS",
+        "score": 0.2681733965873718
+      },
+      {
+        "table": "NUCLEUS_TABLES",
+        "score": 0.26593607664108276
+      },
+      {
+        "table": "PARTITIONS",
+        "score": 0.25367170572280884
+      },
+      {
+        "table": "SDS",
+        "score": 0.2258395552635193
+      },
+      {
+        "table": "SERDES",
+        "score": 0.2087825983762741
+      },
+      {
+        "table": "SKEWED_COL_NAMES",
+        "score": 0.2001609206199646
+      }
+    ],
+    "gold_ranks": {
+      "TBLS": 1,
+      "SDS": 8
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_016550_s2_q3_4c02baecf6",
+    "schema_id": "schema_016550",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Identify the usernames of all students who attended tutoring sessions in October 2021 and also submitted feedback for any course, joining the session details with the feedback records.",
+    "gold_tables": [
+      "ateneo_db_course_language_course_feedback",
+      "ateneo_db_tutor_student_sessions",
+      "ory_users_users"
+    ],
+    "candidate_count": 255,
+    "ranked_tables": [
+      {
+        "table": "ateneo_db_tutor_feedback_sessions",
+        "score": 0.6749085783958435
+      },
+      {
+        "table": "ateneo_db_student_course_feedback",
+        "score": 0.5934808850288391
+      },
+      {
+        "table": "ateneo_db_course_language_course_feedback",
+        "score": 0.5457761883735657
+      },
+      {
+        "table": "ateneo_db_course_material_feedback",
+        "score": 0.5356785655021667
+      },
+      {
+        "table": "ateneo_db_tutor_student_sessions",
+        "score": 0.5356069207191467
+      },
+      {
+        "table": "ateneo_db_course_language_course_enrollments_feedback",
+        "score": 0.5271002650260925
+      },
+      {
+        "table": "ateneo_db_course_assessment_feedback",
+        "score": 0.525676429271698
+      },
+      {
+        "table": "ateneo_db_course_language_course_feedback_feedback",
+        "score": 0.5113111734390259
+      },
+      {
+        "table": "ateneo_db_course_submission_feedback",
+        "score": 0.5034750699996948
+      },
+      {
+        "table": "ateneo_db_course_language_course_history_feedback",
+        "score": 0.4781920909881592
+      }
+    ],
+    "gold_ranks": {
+      "ory_users_users": 16,
+      "ateneo_db_course_language_course_feedback": 3,
+      "ateneo_db_tutor_student_sessions": 5
+    },
+    "recall_at_5": 0.6666666666666666,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_016479_s0_q7_484a83ccb5",
+    "schema_id": "schema_016479",
+    "variant": "verbose",
+    "method": "finetuned_sbert",
+    "question": "Find the season name, the count of unique report types generated, and the total number of medals awarded per season, filtering for seasons where the average fan statistic value is above the global average and the number of documents is less than the number of medals, requiring complex aggregation and subqueries.",
+    "gold_tables": [
+      "tournament_analytics_reports",
+      "tournament_fan_statistics",
+      "tournament_official_documents",
+      "tournament_player_medals",
+      "tournament_seasons"
+    ],
+    "candidate_count": 69,
+    "ranked_tables": [
+      {
+        "table": "tournament_seasons",
+        "score": 0.4635787904262543
+      },
+      {
+        "table": "tournament_medal_types",
+        "score": 0.3986108899116516
+      },
+      {
+        "table": "tournament_player_medals",
+        "score": 0.3830018639564514
+      },
+      {
+        "table": "tournament_analytics_reports",
+        "score": 0.3730531930923462
+      },
+      {
+        "table": "tournament_fan_statistics",
+        "score": 0.3161861300468445
+      },
+      {
+        "table": "tournament_weather_data",
+        "score": 0.24251386523246765
+      },
+      {
+        "table": "tournament_awards",
+        "score": 0.23790030181407928
+      },
+      {
+        "table": "tournament_team_stats",
+        "score": 0.23435905575752258
+      },
+      {
+        "table": "tournamentINFRINGEMENT_check",
+        "score": 0.22204528748989105
+      },
+      {
+        "table": "tournament_official_documents",
+        "score": 0.19645094871520996
+      }
+    ],
+    "gold_ranks": {
+      "tournament_official_documents": 10,
+      "tournament_fan_statistics": 5,
+      "tournament_player_medals": 3,
+      "tournament_seasons": 1,
+      "tournament_analytics_reports": 4
+    },
+    "recall_at_5": 0.8,
+    "all_tables_at_5": false
+  }
+]
