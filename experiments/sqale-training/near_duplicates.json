@@ -1,0 +1,41 @@
+{
+  "method": "word 3-gram Jaccard >= 0.85; verbose only; minimum 8 tokens; candidate generation skips trigrams with over 1000 postings",
+  "matches": [
+    {
+      "test_question_id": "schema_013626_s3_q3_4bd9a6dbee",
+      "matches": [
+        [
+          1.0,
+          "schema_015483_s2_q3_7320b4331b"
+        ]
+      ]
+    },
+    {
+      "test_question_id": "schema_011898_s1_q0_4b0939d4f6",
+      "matches": [
+        [
+          1.0,
+          "schema_000524_s0_q0_e9d336c78c"
+        ]
+      ]
+    },
+    {
+      "test_question_id": "schema_014903_s1_q0_eb4fd04963",
+      "matches": [
+        [
+          0.8888888888888888,
+          "schema_019066_s1_q3_01a5ecdfe4"
+        ]
+      ]
+    },
+    {
+      "test_question_id": "schema_010522_s0_q0_0a6cdf9546",
+      "matches": [
+        [
+          1.0,
+          "schema_003439_s3_q0_9cf4ebe9a1"
+        ]
+      ]
+    }
+  ]
+}
