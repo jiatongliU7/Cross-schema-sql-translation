@@ -1,0 +1,13 @@
+{
+  "dataset_test_questions_total": 8100,
+  "schemas_in_predictions": 417,
+  "valid_questions": 7970,
+  "missing_variants": 584,
+  "remaining_schema_failures": 6,
+  "sql_failures": 15,
+  "original_seconds": 369.48,
+  "retry_seconds": 175.42,
+  "recovered_schemas_attempted": 105,
+  "model": "existing_checkpoint",
+  "model_sha256": "6d113b73a84689eb1a5e08a60981742604f39030ab434791ccd2c8efdc34bb38"
+}

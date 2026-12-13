@@ -1,0 +1,978 @@
+[
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "verbose",
+    "method": "word_overlap",
+    "question": "I need to identify which employees have been assessed on the skill 'Object-Oriented Class Creation' and what their scores were; please join the skill catalog with the assessment records to return the skill name, the employee ID, the assessor ID, and the score for every assessment involving this specific competency.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 6.0
+      },
+      {
+        "table": "f_employee",
+        "score": 3.0
+      },
+      {
+        "table": "g_employment_history",
+        "score": 3.0
+      },
+      {
+        "table": "i_enrollment",
+        "score": 3.0
+      },
+      {
+        "table": "n_skill",
+        "score": 3.0
+      },
+      {
+        "table": "nn_employee_kpi",
+        "score": 3.0
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 3.0
+      },
+      {
+        "table": "oo_kpi_review",
+        "score": 3.0
+      },
+      {
+        "table": "pp_meeting_schedule",
+        "score": 3.0
+      },
+      {
+        "table": "q_checkout",
+        "score": 3.0
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 5,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 1.0,
+    "all_tables_at_5": true
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "verbose",
+    "method": "pretrained_sbert",
+    "question": "I need to identify which employees have been assessed on the skill 'Object-Oriented Class Creation' and what their scores were; please join the skill catalog with the assessment records to return the skill name, the employee ID, the assessor ID, and the score for every assessment involving this specific competency.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 0.5601557493209839
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 0.5311899185180664
+      },
+      {
+        "table": "zbl_employee_skill_level",
+        "score": 0.5176637172698975
+      },
+      {
+        "table": "zzz_employee_certification",
+        "score": 0.4980611801147461
+      },
+      {
+        "table": "zay_employee_skill_type",
+        "score": 0.4951740503311157
+      },
+      {
+        "table": "zdd_compliance_training",
+        "score": 0.4918985962867737
+      },
+      {
+        "table": "zbn_employee_performance",
+        "score": 0.482500821352005
+      },
+      {
+        "table": "zbj_training_certificate",
+        "score": 0.4607923924922943
+      },
+      {
+        "table": "xx_employee_feedback",
+        "score": 0.4583969712257385
+      },
+      {
+        "table": "n_skill",
+        "score": 0.4425114095211029
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 10,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "evidence_supported",
+    "method": "word_overlap",
+    "question": "Retrieve the skill name, employee ID, assessor ID, and score for all assessments of 'Object-Oriented Class Creation'., evidence: Assessment records link employees to skills via assessor IDs and include numeric scores.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 6.0
+      },
+      {
+        "table": "zac_employee_dependent",
+        "score": 4.0
+      },
+      {
+        "table": "f_employee",
+        "score": 3.0
+      },
+      {
+        "table": "g_employment_history",
+        "score": 3.0
+      },
+      {
+        "table": "n_skill",
+        "score": 3.0
+      },
+      {
+        "table": "nn_employee_kpi",
+        "score": 3.0
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 3.0
+      },
+      {
+        "table": "oo_kpi_review",
+        "score": 3.0
+      },
+      {
+        "table": "pp_meeting_schedule",
+        "score": 3.0
+      },
+      {
+        "table": "v_performance_review",
+        "score": 3.0
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 5,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 1.0,
+    "all_tables_at_5": true
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "evidence_supported",
+    "method": "pretrained_sbert",
+    "question": "Retrieve the skill name, employee ID, assessor ID, and score for all assessments of 'Object-Oriented Class Creation'., evidence: Assessment records link employees to skills via assessor IDs and include numeric scores.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 0.5433106422424316
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 0.4932476878166199
+      },
+      {
+        "table": "zdd_compliance_training",
+        "score": 0.4746522009372711
+      },
+      {
+        "table": "zay_employee_skill_type",
+        "score": 0.4642169177532196
+      },
+      {
+        "table": "zbn_employee_performance",
+        "score": 0.44764018058776855
+      },
+      {
+        "table": "zbl_employee_skill_level",
+        "score": 0.44107651710510254
+      },
+      {
+        "table": "xx_employee_feedback",
+        "score": 0.4195508062839508
+      },
+      {
+        "table": "zzz_employee_certification",
+        "score": 0.40848302841186523
+      },
+      {
+        "table": "zbj_training_certificate",
+        "score": 0.4070045053958893
+      },
+      {
+        "table": "v_performance_review",
+        "score": 0.3928490877151489
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 13,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "structured",
+    "method": "word_overlap",
+    "question": "1. Join the skill catalog with the assessment records.\n2. Filter for the skill 'Object-Oriented Class Creation'.\n3. Return the skill name, employee ID, assessor ID, and score for every assessment involving this competency.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 6.0
+      },
+      {
+        "table": "f_employee",
+        "score": 3.0
+      },
+      {
+        "table": "g_employment_history",
+        "score": 3.0
+      },
+      {
+        "table": "n_skill",
+        "score": 3.0
+      },
+      {
+        "table": "nn_employee_kpi",
+        "score": 3.0
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 3.0
+      },
+      {
+        "table": "oo_kpi_review",
+        "score": 3.0
+      },
+      {
+        "table": "pp_meeting_schedule",
+        "score": 3.0
+      },
+      {
+        "table": "q_checkout",
+        "score": 3.0
+      },
+      {
+        "table": "v_performance_review",
+        "score": 3.0
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 4,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 1.0,
+    "all_tables_at_5": true
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "structured",
+    "method": "pretrained_sbert",
+    "question": "1. Join the skill catalog with the assessment records.\n2. Filter for the skill 'Object-Oriented Class Creation'.\n3. Return the skill name, employee ID, assessor ID, and score for every assessment involving this competency.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 0.6194103956222534
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 0.5573934316635132
+      },
+      {
+        "table": "zay_employee_skill_type",
+        "score": 0.5474220514297485
+      },
+      {
+        "table": "zbl_employee_skill_level",
+        "score": 0.535538911819458
+      },
+      {
+        "table": "zdd_compliance_training",
+        "score": 0.5318909287452698
+      },
+      {
+        "table": "n_skill",
+        "score": 0.5091260075569153
+      },
+      {
+        "table": "zzz_employee_certification",
+        "score": 0.4891216456890106
+      },
+      {
+        "table": "zbn_employee_performance",
+        "score": 0.47307369112968445
+      },
+      {
+        "table": "zax_skill_type",
+        "score": 0.4690052270889282
+      },
+      {
+        "table": "zbj_training_certificate",
+        "score": 0.46873486042022705
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 6,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "requirements_list",
+    "method": "word_overlap",
+    "question": "Skill: 'Object-Oriented Class Creation'\nJoin: skill catalog + assessment records\nOutput: skill name, employee ID, assessor ID, score\nScope: all matching assessments",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 6.0
+      },
+      {
+        "table": "f_employee",
+        "score": 3.0
+      },
+      {
+        "table": "g_employment_history",
+        "score": 3.0
+      },
+      {
+        "table": "n_skill",
+        "score": 3.0
+      },
+      {
+        "table": "nn_employee_kpi",
+        "score": 3.0
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 3.0
+      },
+      {
+        "table": "oo_kpi_review",
+        "score": 3.0
+      },
+      {
+        "table": "pp_meeting_schedule",
+        "score": 3.0
+      },
+      {
+        "table": "v_performance_review",
+        "score": 3.0
+      },
+      {
+        "table": "zac_employee_dependent",
+        "score": 3.0
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 4,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 1.0,
+    "all_tables_at_5": true
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "requirements_list",
+    "method": "pretrained_sbert",
+    "question": "Skill: 'Object-Oriented Class Creation'\nJoin: skill catalog + assessment records\nOutput: skill name, employee ID, assessor ID, score\nScope: all matching assessments",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 0.6456189155578613
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 0.5780438184738159
+      },
+      {
+        "table": "zay_employee_skill_type",
+        "score": 0.5754302144050598
+      },
+      {
+        "table": "zbl_employee_skill_level",
+        "score": 0.5654277205467224
+      },
+      {
+        "table": "zdd_compliance_training",
+        "score": 0.5247784852981567
+      },
+      {
+        "table": "n_skill",
+        "score": 0.520857572555542
+      },
+      {
+        "table": "zbn_employee_performance",
+        "score": 0.505012035369873
+      },
+      {
+        "table": "zzz_employee_certification",
+        "score": 0.5031022429466248
+      },
+      {
+        "table": "xx_employee_feedback",
+        "score": 0.48405712842941284
+      },
+      {
+        "table": "zax_skill_type",
+        "score": 0.48338136076927185
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 6,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "short_ambiguous",
+    "method": "word_overlap",
+    "question": "Need the scores and IDs for that OOP class creation competency from the joined assessment logs.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "qq_meeting_notes",
+        "score": 1.0
+      },
+      {
+        "table": "zbp_skill_assessment",
+        "score": 1.0
+      },
+      {
+        "table": "zcu_internal_transfer",
+        "score": 1.0
+      },
+      {
+        "table": "zdb_employee_promotion",
+        "score": 1.0
+      },
+      {
+        "table": "a_tbl",
+        "score": 0.0
+      },
+      {
+        "table": "aa_job_position",
+        "score": 0.0
+      },
+      {
+        "table": "aaa_document",
+        "score": 0.0
+      },
+      {
+        "table": "b_tbl",
+        "score": 0.0
+      },
+      {
+        "table": "bb_job_application",
+        "score": 0.0
+      },
+      {
+        "table": "c_address",
+        "score": 0.0
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 32,
+      "zbp_skill_assessment": 2
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "short_ambiguous",
+    "method": "pretrained_sbert",
+    "question": "Need the scores and IDs for that OOP class creation competency from the joined assessment logs.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 0.5401679277420044
+      },
+      {
+        "table": "zdd_compliance_training",
+        "score": 0.47717708349227905
+      },
+      {
+        "table": "oo_kpi_review",
+        "score": 0.46492016315460205
+      },
+      {
+        "table": "zbl_employee_skill_level",
+        "score": 0.4610067903995514
+      },
+      {
+        "table": "zcw_training_attendance",
+        "score": 0.43650829792022705
+      },
+      {
+        "table": "zbn_employee_performance",
+        "score": 0.4350835084915161
+      },
+      {
+        "table": "zzz_employee_certification",
+        "score": 0.43352872133255005
+      },
+      {
+        "table": "zay_employee_skill_type",
+        "score": 0.42040926218032837
+      },
+      {
+        "table": "zbj_training_certificate",
+        "score": 0.4201890826225281
+      },
+      {
+        "table": "i_enrollment",
+        "score": 0.4069010615348816
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 31,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "short_high_level",
+    "method": "word_overlap",
+    "question": "Retrieve skill name, employee ID, assessor ID, and score for all assessments on 'Object-Oriented Class Creation' by joining the skill catalog and assessment records.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 6.0
+      },
+      {
+        "table": "f_employee",
+        "score": 3.0
+      },
+      {
+        "table": "g_employment_history",
+        "score": 3.0
+      },
+      {
+        "table": "n_skill",
+        "score": 3.0
+      },
+      {
+        "table": "nn_employee_kpi",
+        "score": 3.0
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 3.0
+      },
+      {
+        "table": "oo_kpi_review",
+        "score": 3.0
+      },
+      {
+        "table": "pp_meeting_schedule",
+        "score": 3.0
+      },
+      {
+        "table": "qq_meeting_notes",
+        "score": 3.0
+      },
+      {
+        "table": "v_performance_review",
+        "score": 3.0
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 4,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 1.0,
+    "all_tables_at_5": true
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "short_high_level",
+    "method": "pretrained_sbert",
+    "question": "Retrieve skill name, employee ID, assessor ID, and score for all assessments on 'Object-Oriented Class Creation' by joining the skill catalog and assessment records.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 0.5779699087142944
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 0.5262657403945923
+      },
+      {
+        "table": "zbl_employee_skill_level",
+        "score": 0.4948872923851013
+      },
+      {
+        "table": "zay_employee_skill_type",
+        "score": 0.49327552318573
+      },
+      {
+        "table": "zdd_compliance_training",
+        "score": 0.4887129068374634
+      },
+      {
+        "table": "zbn_employee_performance",
+        "score": 0.4683407247066498
+      },
+      {
+        "table": "zzz_employee_certification",
+        "score": 0.46024948358535767
+      },
+      {
+        "table": "zbj_training_certificate",
+        "score": 0.4410930275917053
+      },
+      {
+        "table": "n_skill",
+        "score": 0.4321066439151764
+      },
+      {
+        "table": "xx_employee_feedback",
+        "score": 0.4313323497772217
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 9,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "casual",
+    "method": "word_overlap",
+    "question": "Hey, can you figure out which employees got tested on 'Object-Oriented Class Creation' and what they scored? Just join the skill catalog and assessment records so I can get the skill name, employee ID, assessor ID, and score for each one.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 6.0
+      },
+      {
+        "table": "f_employee",
+        "score": 3.0
+      },
+      {
+        "table": "g_employment_history",
+        "score": 3.0
+      },
+      {
+        "table": "i_enrollment",
+        "score": 3.0
+      },
+      {
+        "table": "n_skill",
+        "score": 3.0
+      },
+      {
+        "table": "nn_employee_kpi",
+        "score": 3.0
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 3.0
+      },
+      {
+        "table": "oo_kpi_review",
+        "score": 3.0
+      },
+      {
+        "table": "pp_meeting_schedule",
+        "score": 3.0
+      },
+      {
+        "table": "v_performance_review",
+        "score": 3.0
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 5,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 1.0,
+    "all_tables_at_5": true
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "casual",
+    "method": "pretrained_sbert",
+    "question": "Hey, can you figure out which employees got tested on 'Object-Oriented Class Creation' and what they scored? Just join the skill catalog and assessment records so I can get the skill name, employee ID, assessor ID, and score for each one.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 0.5007593631744385
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 0.49858278036117554
+      },
+      {
+        "table": "zdd_compliance_training",
+        "score": 0.47494271397590637
+      },
+      {
+        "table": "zay_employee_skill_type",
+        "score": 0.47132694721221924
+      },
+      {
+        "table": "zbl_employee_skill_level",
+        "score": 0.467669278383255
+      },
+      {
+        "table": "zzz_employee_certification",
+        "score": 0.4647276997566223
+      },
+      {
+        "table": "zbn_employee_performance",
+        "score": 0.45191317796707153
+      },
+      {
+        "table": "zbj_training_certificate",
+        "score": 0.4306274354457855
+      },
+      {
+        "table": "xx_employee_feedback",
+        "score": 0.40833374857902527
+      },
+      {
+        "table": "oo_kpi_review",
+        "score": 0.40564239025115967
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 27,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "spelling_grammar_mistakes",
+    "method": "word_overlap",
+    "question": "I need to know which employees been assessed on the skill 'Object-Oriented Class Creation' and what their scores were; plz join the skill catalog with the assessment records to return the skill name, employee ID, assessor ID, and score for every assessment invloving this specific competancy.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 6.0
+      },
+      {
+        "table": "f_employee",
+        "score": 3.0
+      },
+      {
+        "table": "g_employment_history",
+        "score": 3.0
+      },
+      {
+        "table": "i_enrollment",
+        "score": 3.0
+      },
+      {
+        "table": "n_skill",
+        "score": 3.0
+      },
+      {
+        "table": "nn_employee_kpi",
+        "score": 3.0
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 3.0
+      },
+      {
+        "table": "oo_kpi_review",
+        "score": 3.0
+      },
+      {
+        "table": "pp_meeting_schedule",
+        "score": 3.0
+      },
+      {
+        "table": "q_checkout",
+        "score": 3.0
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 5,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 1.0,
+    "all_tables_at_5": true
+  },
+  {
+    "question_id": "schema_001147_s3_q3_b69f4f3e92",
+    "schema_id": "schema_001147",
+    "difficulty": "moderate",
+    "variant": "spelling_grammar_mistakes",
+    "method": "pretrained_sbert",
+    "question": "I need to know which employees been assessed on the skill 'Object-Oriented Class Creation' and what their scores were; plz join the skill catalog with the assessment records to return the skill name, employee ID, assessor ID, and score for every assessment invloving this specific competancy.",
+    "gold_tables": [
+      "n_skill",
+      "zbp_skill_assessment"
+    ],
+    "candidate_count": 95,
+    "ranked_tables": [
+      {
+        "table": "zbp_skill_assessment",
+        "score": 0.5340367555618286
+      },
+      {
+        "table": "o_employee_skill",
+        "score": 0.5021976232528687
+      },
+      {
+        "table": "zbl_employee_skill_level",
+        "score": 0.4952695965766907
+      },
+      {
+        "table": "zdd_compliance_training",
+        "score": 0.4830473065376282
+      },
+      {
+        "table": "zzz_employee_certification",
+        "score": 0.4746910035610199
+      },
+      {
+        "table": "zay_employee_skill_type",
+        "score": 0.47329574823379517
+      },
+      {
+        "table": "zbn_employee_performance",
+        "score": 0.4627792239189148
+      },
+      {
+        "table": "zbj_training_certificate",
+        "score": 0.4518601894378662
+      },
+      {
+        "table": "zcs_employee_equipment",
+        "score": 0.43017300963401794
+      },
+      {
+        "table": "xx_employee_feedback",
+        "score": 0.4204086363315582
+      }
+    ],
+    "gold_ranks": {
+      "n_skill": 12,
+      "zbp_skill_assessment": 1
+    },
+    "recall_at_5": 0.5,
+    "all_tables_at_5": false
+  }
+]
