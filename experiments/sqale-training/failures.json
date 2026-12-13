@@ -1,0 +1,78 @@
+[
+  {
+    "question_id": "schema_007959_s2_q0_340c1fcde7",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "schema_id": "schema_011759",
+    "error": "parsed 201 tables; expected 218"
+  },
+  {
+    "question_id": "schema_019336_s2_q0_88a825ffcf",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "schema_id": "schema_020517",
+    "error": "parsed 124 tables; expected 140"
+  },
+  {
+    "schema_id": "schema_013932",
+    "error": "parsed 257 tables; expected 289"
+  },
+  {
+    "schema_id": "schema_017170",
+    "error": "parsed 238 tables; expected 262"
+  },
+  {
+    "question_id": "schema_018051_s3_q1_3d72dc28d0",
+    "error": "unresolved SQL tables: , Role"
+  },
+  {
+    "question_id": "schema_004242_s3_q1_10c1e6d141",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "schema_id": "schema_016794",
+    "error": "parsed 260 tables; expected 281"
+  },
+  {
+    "question_id": "schema_000440_s3_q4_42edc532ae",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "question_id": "schema_010522_s2_q0_ad86b3852c",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "question_id": "schema_013410_s0_q1_07b65db4f7",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "question_id": "schema_013410_s0_q0_4c0d76f902",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "question_id": "schema_003084_s3_q0_1ba78a3557",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "question_id": "schema_016218_s0_q0_a6491e2796",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "schema_id": "schema_020355",
+    "error": "parsed 123 tables; expected 166"
+  },
+  {
+    "question_id": "schema_015462_s3_q0_805e45f7f3",
+    "error": "unresolved SQL tables: "
+  },
+  {
+    "schema_id": "schema_007620",
+    "error": "'NoneType' object has no attribute 'name'"
+  },
+  {
+    "question_id": "schema_021705_s3_q1_5b768242ea",
+    "error": "No expression was parsed from '-- Since SnippetBookmark is empty, no user has bookmarked any snippets. -- The question asks for a user who has BOTH the most bookmarks AND the most pending/declined invitations. -- With zero bookmarks, the \"most bookmarks\" condition is satisfied by all users (max = 0)"
+  }
+]
