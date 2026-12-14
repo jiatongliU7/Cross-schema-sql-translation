@@ -1,29 +1,102 @@
 # Robustness of Table-Level Schema Linking
 
-**Research question:** How do changes in a natural-language question's wording affect a model's ability to retrieve the database tables used by its reference SQL?
+A COMS 4705 NLP project studying how the wording of a natural-language question affects retrieval of the database tables used in its reference SQL. The study compares lexical retrieval and Sentence-BERT before and after task-specific fine-tuning.
 
-This exploratory COMS 4705 project compares word overlap, BM25, pretrained Sentence-BERT, and a Sentence-BERT model fine-tuned on SQaLe. For each question, methods rank the tables in its database using table names and column names; foreign-key relationships are not input to these retrieval methods. We report mean per-question reference-table Recall@5, the fraction with every reference table in the top five, and paired changes across question phrasings.
+**Research question:** How do different phrasings of a question affect a model's ability to identify relevant database tables?
 
-## Results and code
+## Task: from a question to database tables
 
-- [Four-method test comparison (excluding exact train-text overlaps)](experiments/sqale-training/bm25/comparison_excluding_exact_overlap.csv)
-- [BM25 experiment and settings](experiments/sqale-training/bm25/README.md)
+Given a question and a database schema, rank the schema's tables by relevance. For example:
+
+```text
+Question: Which prescriptions and treatments were recorded?
+Candidates: prescriptions, treatments, vet_visits, ...
+Output: ranked table names and scores
+Reference: table names extracted from the reference SQL
+```
+
+This is table retrieval for text-to-SQL, not SQL generation. The reference is the set of tables in the supplied SQL; another valid query may use a different set. The dataset's `relevant_tables` field is not used as the reference because it can contain tables absent from that SQL.
+
+## Dataset and question categories
+
+We use [SQaLe-2 Queries](https://huggingface.co/datasets/trl-lab/SQaLe-2-text-to-SQL-Queries) and its companion [SQaLe-2 Schemas](https://huggingface.co/datasets/trl-lab/SQaLe-2-text-to-SQL-Schemas). Query records contain a question ID, schema ID, reference SQL, difficulty, and multiple question variants. Schema records contain the corresponding database definition. We join records by schema ID and parse schema and reference SQL to obtain candidate tables, columns, and reference tables.
+
+The dataset supplies these **question variants**, rather than a separate classifier trained by this project:
+
+| Variant | Intended style or information |
+| --- | --- |
+| `verbose` | Detailed question; used as the comparison reference and for SBERT training. |
+| `evidence_supported` | Question with additional evidence; the extra information can change the task. |
+| `structured` | A structured, often multi-line formulation. |
+| `requirements_list` | Requirements presented as a list or compact sequence. |
+| `short_ambiguous` | Shorter, potentially underspecified question. |
+| `short_high_level` | Short, high-level formulation. |
+| `casual` | Informal or conversational formulation. |
+| `spelling_grammar_mistakes` | Formulation containing spelling or grammar errors. |
+
+The categories come from the dataset; we do not train a model to predict the category. They are useful diagnostic groupings, but a variant may change several things at once, including content and length. Semantic equivalence is not guaranteed. In particular, `evidence_supported` can add information, and ambiguous questions can omit information.
+
+## Data preparation and splits
+
+1. Read the official SQaLe train query and schema data and join them by schema ID. Parse schema definitions to produce each table's name and column names, and parse each reference SQL to obtain its reference table set.
+2. Filter missing or invalid verbose questions and some headings; log schema and SQL parsing failures. The filtering is imperfect and some non-question headings remain.
+3. Use a schema-disjoint internal development split from official train for development; train on verbose questions from official train. The recorded full run sampled **161,317 questions from 8,608 schemas**. See [training metadata](experiments/sqale-training/training_metadata.json) and [preparation counts](experiments/sqale-training/training_preparation_counts.json).
+4. Evaluate on the official test split and its available variants. Of 423 test schemas, 416 were parsed; the initial valid verbose set contained 7,846 questions. After excluding 28 question IDs whose normalized text matched a used training question, 7,818 verbose questions remained. Variant counts differ. See the [test report](experiments/sqale-training/TEST_REPORT.md) and [leakage audit](experiments/sqale-training/leakage.json).
+
+The official test split had already been inspected during earlier exploration, so it is **not an untouched final test**. Exact-text filtering does not rule out semantic duplicates or shared schema lineage. The published preparation script and notebook are single-shard pilots and have not been validated as an end-to-end reconstruction of the full training run; see [training notes](experiments/sqale-training/README.md).
+
+## Methods
+
+All methods rank candidate tables within each schema using the question and the table name plus its column names. Foreign keys, table contents, and SQL are not model inputs at inference time; SQL is used to construct evaluation references.
+
+- **Word overlap:** count shared distinct lower-case alphanumeric tokens between the question and each table description.
+- **BM25:** score the question against table descriptions as documents within the schema, using `k1=1.2`, `b=0.75`, and the settings in the [BM25 README](experiments/sqale-training/bm25/README.md). BM25 does not require model training.
+- **Pretrained SBERT:** encode question and table descriptions using `sentence-transformers/all-MiniLM-L6-v2`, then rank by cosine similarity.
+- **Fine-tuned SBERT:** start with the same pretrained model and update it using SQaLe verbose questions. For each training question, the recorded procedure samples a reference table as a positive and a same-schema non-reference table as a negative; it optimizes their similarity scores for one epoch. A non-reference table may nevertheless be a valid alternative. The checkpoint and its metadata are distinct from the pretrained model; the weights themselves are not included here.
+
+The predicted output is a ranking with scores, not an automatically chosen set of tables. Scores from different methods are not calibrated probabilities and should not be compared directly across methods.
+
+## Evaluation
+
+**Mean per-question Recall@5** is the fraction of reference tables appearing among the top five candidates, averaged across questions. For example, if a reference SQL uses two tables and one is in the top five, that question's recall is 1/2. We also report the fraction of questions for which all reference tables are in the top five. This second metric cannot be 100% on a question with more than five reference tables.
+
+For wording analysis, paired results compare a variant with `verbose` **on the same questions where both versions are available**. Aggregate variant scores can have different question counts and should not be subtracted as though they were paired.
+
+### Official test results: four-method comparison
+
+Mean per-question Recall@5 after excluding the 28 exact-overlap IDs (higher is better):
+
+| Question variant | Questions | Word overlap | BM25 | Pretrained SBERT | Fine-tuned SBERT |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Verbose | 7,818 | 62.47% | 68.49% | 73.15% | **89.99%** |
+| Casual | 7,020 | 58.34% | 63.73% | 71.98% | **87.37%** |
+| Spelling / grammar mistakes | 7,020 | 58.79% | 64.69% | 71.19% | **88.09%** |
+| Short, ambiguous | 7,020 | 39.21% | 42.40% | 58.82% | **70.84%** |
+
+On the same 7,020 paired questions, fine-tuned SBERT drops from 90.54% for verbose to 70.84% for short ambiguous, a decrease of 19.71 percentage points (rounding applies). This is an association with the dataset's variant, not proof that length alone caused the drop. Full results for all eight variants, paired changes and the all-tables metric are in the [comparison CSV](experiments/sqale-training/bm25/comparison_excluding_exact_overlap.csv).
+
+BM25 was computed locally using the saved questions and a newly parsed schema; the other three results reuse earlier predictions. Candidate counts, reference tables, and saved top-ten names were checked, but full column descriptions were not verified identical across parsing environments. Parser versions were not pinned, so this comparison remains exploratory.
+
+## Repository guide
+
+```text
+experiments/
+  sqale-training/             Training and development/test evaluation code and reports
+    bm25/                    BM25 code, settings, and four-method result CSVs
+  sqale-full/                Earlier full SQaLe exploration
+  sqale-pilot/               Initial small feasibility experiment
+archive/
+  cross-schema-sql-translation/  Previous SQL translation project
+```
+
+- [BM25 code, settings and result files](experiments/sqale-training/bm25/)
+- [Training code, metadata and development results](experiments/sqale-training/)
 - [Test protocol, leakage audit and limitations](experiments/sqale-training/TEST_REPORT.md)
-- [Training code, development results and pilot notebook](experiments/sqale-training/)
 - [Earlier SQaLe exploration](experiments/sqale-full/)
-- [Archived cross-schema SQL translation project](archive/cross-schema-sql-translation/)
+- [Previous SQL translation project](archive/cross-schema-sql-translation/)
 
-| Test phrasing | Word overlap | BM25 | Pretrained SBERT | Fine-tuned SBERT |
-| --- | ---: | ---: | ---: | ---: |
-| Verbose | 62.47% | 68.49% | 73.15% | 89.99% |
-| Casual | 58.34% | 63.73% | 71.98% | 87.37% |
-| Spelling / grammar mistakes | 58.79% | 64.69% | 71.19% | 88.09% |
-| Short, ambiguous | 39.21% | 42.40% | 58.82% | 70.84% |
+These are actual folders and files in the repository; the links above are shortcuts. The source dataset, trained checkpoint, and full per-question prediction files are **not** included in GitHub. See the linked experiment READMEs for dependencies and commands; full reproduction requires those artifacts, pinned dependencies, and a verified full-data preparation workflow.
 
-Figures are Recall@5 after excluding the 28 test question IDs with exact matches to training text. Variant counts differ; use paired metrics when comparing wording. Short ambiguous versus verbose changes more than length, so the observed drop cannot isolate a single cause. Evidence-supported questions include additional information and should not be treated as a tone-only change.
+## Limitations and next steps
 
-## Interpretation limits
-
-The official test split was previously explored and is not an untouched final test. The official placeholder filter and an extra heading filter still left non-question headings, including some in training. Duplicate-text checks and a limited lexical near-duplicate audit found overlaps; related schemas and semantic duplicates may remain. Seven test schemas, some questions, and some variants were excluded due to parsing or filtering. SQL-derived reference tables need not be the only valid choices. BM25 was calculated using locally parsed schemas, while the saved SBERT runs used the Colab parser environment: candidate counts, reference tables, and saved top-ten names were checked, but full schema/column equality across environments was not established. Consequently these comparisons are exploratory.
-
-The full training checkpoint, source data, and per-question scores are not stored in this GitHub repository. The included notebook is a single-shard pilot, not a validated reproduction of the larger training run. SQaLe data are available from [Queries](https://huggingface.co/datasets/trl-lab/SQaLe-2-text-to-SQL-Queries) and [Schemas](https://huggingface.co/datasets/trl-lab/SQaLe-2-text-to-SQL-Schemas). See the experiment reports before citing results.
+Reference-SQL tables are imperfect labels, schema recovery is heuristic, some placeholder text remains, near-duplicate detection is incomplete, and variants may differ in meaning. Manually inspect a sample of errors and question pairs before making causal claims; freeze the protocol and use a genuinely uninspected evaluation set for confirmatory results. Results should be interpreted alongside model size, architecture, inputs, and compute, especially if an LLM baseline is added.
