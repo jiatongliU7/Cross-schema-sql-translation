@@ -81,7 +81,18 @@ Mean per-question Recall@5 after excluding the 28 exact-overlap IDs (higher is b
 | Spelling / grammar mistakes | 7,020 | 58.79% | 64.69% | 71.19% | **88.09%** |
 | Short, ambiguous | 7,020 | 39.21% | 42.40% | 58.82% | **70.84%** |
 
-On the same 7,020 paired questions, fine-tuned SBERT drops from 90.54% for verbose to 70.84% for short ambiguous, a decrease of 19.71 percentage points (rounding applies). This is an association with the dataset's variant, not proof that length alone caused the drop. Full results for all eight variants and the all-tables metric are in the [unified summary](results/unified/summary.csv); same-question comparisons and schema-cluster bootstrap intervals are in [paired results](results/unified/paired.csv).
+### Paired wording analysis
+
+For each method, the table reports the change in mean per-question Recall@5 from the verbose version to the indicated variant on the **same 7,020 questions**. Values are in percentage points; negative values mean performance decreased.
+
+| Method | Casual | Spelling / grammar mistakes | Short high-level | Short ambiguous |
+| --- | ---: | ---: | ---: | ---: |
+| Word overlap | −4.26 | −3.82 | −6.51 | −23.39 |
+| BM25 | −4.78 | −3.81 | −6.94 | −26.10 |
+| Pretrained SBERT | −1.76 | −2.55 | −3.11 | −14.92 |
+| Fine-tuned SBERT | −3.17 | −2.45 | −5.68 | −19.71 |
+
+For example, fine-tuned SBERT drops from 90.54% to 70.84% for the paired short-ambiguous questions, a decrease of 19.71 percentage points (rounding applies). These changes describe dataset variants; they do not establish that tone, length, or spelling alone caused the differences. Full results for all eight variants and the all-tables metric are in the [unified summary](results/unified/summary.csv); same-question comparisons and schema-cluster bootstrap intervals are in [paired results](results/unified/paired.csv).
 
 All four methods were rerun on the same saved [schema snapshot](results/unified/schema_snapshot.json.gz), containing table and column names for 416 schemas. The [full predictions](results/unified/predictions.jsonl.gz) contain 57,764 question-variant records per method, including top-ten table names and scores. Inputs come from the previously processed test cohort; this is an exploratory rerun, not an untouched test. The parser has a heuristic fallback and input labels can be imperfect. See the [unified run details](experiments/sqale-training/unified/README.md) and [four inspected error cases](results/unified/ERROR_ANALYSIS.md). Earlier non-unified results are retained for history and should not be mixed with this table.
 
