@@ -38,9 +38,17 @@ The categories come from the dataset; we do not train a model to predict the cat
 
 ## Data preparation and splits
 
+| Stage | Data | Recorded size | Purpose |
+| --- | --- | ---: | --- |
+| Training | Official train | 161,317 questions | Fine-tune SBERT to associate questions with reference tables. |
+| Test | Official test | Approximately 8,100 rows in the dataset viewer | Evaluate table retrieval on test questions. |
+| Reported test results | Processed official test | 7,818 verbose or 7,020 for several other variants | Calculate results separately for each available question phrasing. |
+
+The **161,317** count is training data, not the number of test questions in the result table. Test starts from a separate official split. The raw test count above is an approximate dataset-viewer figure, not a separately verified unfiltered count; the dataset revision was not pinned. The evaluated counts are lower because parsing, question-quality and exact train-text overlap filters removed some records, and not every phrasing was usable for every question. Different variant rows can represent different versions of the same question, so their counts should not be summed as independent questions.
+
 1. Read the official SQaLe train query and schema data and join them by schema ID. Parse schema definitions to produce each table's name and column names, and parse each reference SQL to obtain its reference table set.
 2. Filter missing or invalid verbose questions and some headings; log schema and SQL parsing failures. The filtering is imperfect and some non-question headings remain.
-3. Use a schema-disjoint internal development split from official train for development; train on verbose questions from official train. The recorded full run sampled **161,317 questions from 8,608 schemas**. See [training metadata](experiments/sqale-training/training_metadata.json) and [preparation counts](experiments/sqale-training/training_preparation_counts.json).
+3. An internal schema-disjoint development split was used for development, and verbose questions from official train were used for training. The precise relationship between that development split and the recorded full training run still needs verification from the original run artifacts. The recorded full run sampled **161,317 questions from 8,608 schemas**. See [training metadata](experiments/sqale-training/training_metadata.json) and [preparation counts](experiments/sqale-training/training_preparation_counts.json).
 4. Evaluate on the official test split and its available variants. Of 423 test schemas, 416 were parsed; the initial valid verbose set contained 7,846 questions. After excluding 28 question IDs whose normalized text matched a used training question, 7,818 verbose questions remained. Variant counts differ. See the [test report](experiments/sqale-training/TEST_REPORT.md) and [leakage audit](experiments/sqale-training/leakage.json).
 
 The official test split had already been inspected during earlier exploration, so it is **not an untouched final test**. Exact-text filtering does not rule out semantic duplicates or shared schema lineage. The published preparation script and notebook are single-shard pilots and have not been validated as an end-to-end reconstruction of the full training run; see [training notes](experiments/sqale-training/README.md).
