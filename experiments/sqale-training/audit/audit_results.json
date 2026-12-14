@@ -1,0 +1,61 @@
+{
+  "train_dev": {
+    "recorded_training_id_count": 161317,
+    "unique_training_ids": 161317,
+    "id_without_parseable_schema": 0,
+    "recorded_train_schema_ids": 8635,
+    "recorded_dev_schema_ids": 110,
+    "recorded_train_dev_schema_overlap": 0,
+    "actual_training_schemas_from_ids": 8608,
+    "actual_development_schemas_in_predictions": 110,
+    "training_dev_question_id_overlap": 0,
+    "training_dev_schema_overlap": 0,
+    "training_schemas_outside_recorded_train_split": 0,
+    "development_schemas_outside_recorded_dev_split": 0,
+    "development_question_ids": 2757,
+    "first_shard_train_questions_checked_for_text": 161317,
+    "first_shard_dev_questions_checked_for_text": 2757,
+    "first_shard_dev_exact_verbose_text_matches": 0,
+    "first_shard_exact_matches_examples": []
+  },
+  "test_input_fields": {
+    "bm25": {
+      "records": 57982,
+      "duplicate_keys": 0,
+      "missing_vs_word_overlap": 0,
+      "extra_vs_word_overlap": 0,
+      "field_mismatches": {},
+      "example_mismatches": {}
+    },
+    "finetuned_sbert": {
+      "records": 57982,
+      "duplicate_keys": 0,
+      "missing_vs_word_overlap": 0,
+      "extra_vs_word_overlap": 0,
+      "field_mismatches": {},
+      "example_mismatches": {}
+    },
+    "pretrained_sbert": {
+      "records": 57982,
+      "duplicate_keys": 0,
+      "missing_vs_word_overlap": 0,
+      "extra_vs_word_overlap": 0,
+      "field_mismatches": {},
+      "example_mismatches": {}
+    },
+    "word_overlap": {
+      "records": 57982,
+      "duplicate_keys": 0,
+      "missing_vs_word_overlap": 0,
+      "extra_vs_word_overlap": 0,
+      "field_mismatches": {},
+      "example_mismatches": {}
+    }
+  },
+  "limitations": [
+    "Training question schema IDs extracted from SQaLe question IDs; no complete independent training schema provenance saved.",
+    "Text overlap checked only against locally available first query shard and verbose texts; no semantic duplicate audit.",
+    "Predictions save candidate counts and top ten, not the full table list or column descriptions. Full candidate and schema input equality cannot be proven from predictions alone.",
+    "BM25 was run using newly parsed schemas; SBERT used an earlier parsing environment."
+  ]
+}
