@@ -73,23 +73,27 @@ Mean per-question Recall@5 after excluding the 28 exact-overlap IDs (higher is b
 | Spelling / grammar mistakes | 7,020 | 58.79% | 64.69% | 71.19% | **88.09%** |
 | Short, ambiguous | 7,020 | 39.21% | 42.40% | 58.82% | **70.84%** |
 
-On the same 7,020 paired questions, fine-tuned SBERT drops from 90.54% for verbose to 70.84% for short ambiguous, a decrease of 19.71 percentage points (rounding applies). This is an association with the dataset's variant, not proof that length alone caused the drop. Full results for all eight variants, paired changes and the all-tables metric are in the [comparison CSV](experiments/sqale-training/bm25/comparison_excluding_exact_overlap.csv).
+On the same 7,020 paired questions, fine-tuned SBERT drops from 90.54% for verbose to 70.84% for short ambiguous, a decrease of 19.71 percentage points (rounding applies). This is an association with the dataset's variant, not proof that length alone caused the drop. Full results for all eight variants, paired changes and the all-tables metric are in the [comparison CSV](results/comparison_excluding_exact_overlap.csv).
 
 BM25 was computed locally using the saved questions and a newly parsed schema; the other three results reuse earlier predictions. Candidate counts, reference tables, and saved top-ten names were checked, but full column descriptions were not verified identical across parsing environments. Parser versions were not pinned, so this comparison remains exploratory.
 
 ## Repository guide
 
 ```text
+data/                         Dataset source and preparation guide
+results/                      Test comparison and BM25 results
 experiments/
   sqale-training/             Training and development/test evaluation code and reports
-    bm25/                    BM25 code, settings, and four-method result CSVs
+    bm25/                    BM25 code and experiment settings
   sqale-full/                Earlier full SQaLe exploration
   sqale-pilot/               Initial small feasibility experiment
 archive/
   cross-schema-sql-translation/  Previous SQL translation project
 ```
 
-- [BM25 code, settings and result files](experiments/sqale-training/bm25/)
+- [Dataset guide](data/)
+- [Results and four-method comparison](results/)
+- [BM25 code and settings](experiments/sqale-training/bm25/)
 - [Training code, metadata and development results](experiments/sqale-training/)
 - [Test protocol, leakage audit and limitations](experiments/sqale-training/TEST_REPORT.md)
 - [Earlier SQaLe exploration](experiments/sqale-full/)
