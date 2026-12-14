@@ -1,0 +1,19 @@
+{
+  "schemas": 416,
+  "prediction_records": 231056,
+  "excluded_question_ids": 28,
+  "schema_snapshot_sha256_canonical_json": "48ae09862f339e5cd3fddcb52401d82afd9c4f0b2f73068ff04b35ba0fe8498a",
+  "seconds": 787.4336287975311,
+  "torch": "2.6.0",
+  "transformers": "4.49.0",
+  "sqlglot": "30.7.0",
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "threads": 4,
+  "models": {
+    "pretrained": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "finetuned": "ccd1e940420e621b26de3858345fffe1a7053309a9ab34417a5be27dc6e75d4a"
+  }
+}

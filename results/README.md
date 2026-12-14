@@ -1,8 +1,21 @@
 # Results
 
-- [Four-method test comparison, excluding exact train-text overlaps](comparison_excluding_exact_overlap.csv): all eight question variants, Recall@5, all-reference-tables-in-top-five and paired comparisons.
-- [BM25 test results, excluding exact overlaps](bm25_excluding_exact_overlap.csv).
-- [BM25 results before the overlap exclusion](bm25_all.csv).
-- [Development results](../experiments/sqale-training/development_summary.csv) and [test protocol and audit](../experiments/sqale-training/TEST_REPORT.md).
+## Current: unified schema input
 
-These are exploratory summaries. The official test set had previously been inspected. Individual predictions and trained weights are not included; see the main README for limitations.
+- [Per-variant four-method summary](unified/summary.csv)
+- [Same-question paired differences and schema-cluster bootstrap intervals](unified/paired.csv)
+- [Full per-question predictions, including top-ten tables and scores](unified/predictions.jsonl.gz)
+- [Shared table/column schema snapshot](unified/schema_snapshot.json.gz) and [run metadata](unified/metadata.json)
+- [Four inspected cases](unified/ERROR_ANALYSIS.md) and [40-case review sample](unified/review_sample.csv)
+- [Unified experiment code and details](../experiments/sqale-training/unified/)
+
+The official test set was previously inspected; these are exploratory results. The sample consists of selected declines and does not estimate error prevalence. Model weights are not included.
+
+## Historical results
+
+These earlier results are retained for comparison; the current unified run above supersedes them for the main report.
+
+- [Earlier four-method test comparison](comparison_excluding_exact_overlap.csv)
+- [BM25 excluding exact overlaps](bm25_excluding_exact_overlap.csv)
+- [BM25 before overlap exclusion](bm25_all.csv)
+- [Development results](../experiments/sqale-training/development_summary.csv) and [original test report](../experiments/sqale-training/TEST_REPORT.md)

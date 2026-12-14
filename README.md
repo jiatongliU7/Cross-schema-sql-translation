@@ -76,23 +76,25 @@ Mean per-question Recall@5 after excluding the 28 exact-overlap IDs (higher is b
 
 | Question variant | Questions | Word overlap | BM25 | Pretrained SBERT | Fine-tuned SBERT |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Verbose | 7,818 | 62.47% | 68.49% | 73.15% | **89.99%** |
+| Verbose | 7,818 | 62.46% | 68.49% | 73.15% | **89.99%** |
 | Casual | 7,020 | 58.34% | 63.73% | 71.98% | **87.37%** |
 | Spelling / grammar mistakes | 7,020 | 58.79% | 64.69% | 71.19% | **88.09%** |
 | Short, ambiguous | 7,020 | 39.21% | 42.40% | 58.82% | **70.84%** |
 
-On the same 7,020 paired questions, fine-tuned SBERT drops from 90.54% for verbose to 70.84% for short ambiguous, a decrease of 19.71 percentage points (rounding applies). This is an association with the dataset's variant, not proof that length alone caused the drop. Full results for all eight variants, paired changes and the all-tables metric are in the [comparison CSV](results/comparison_excluding_exact_overlap.csv).
+On the same 7,020 paired questions, fine-tuned SBERT drops from 90.54% for verbose to 70.84% for short ambiguous, a decrease of 19.71 percentage points (rounding applies). This is an association with the dataset's variant, not proof that length alone caused the drop. Full results for all eight variants and the all-tables metric are in the [unified summary](results/unified/summary.csv); same-question comparisons and schema-cluster bootstrap intervals are in [paired results](results/unified/paired.csv).
 
-BM25 was computed locally using the saved questions and a newly parsed schema; the other three results reuse earlier predictions. Candidate counts, reference tables, and saved top-ten names were checked, but full column descriptions were not verified identical across parsing environments. Parser versions were not pinned, so this comparison remains exploratory.
+All four methods were rerun on the same saved [schema snapshot](results/unified/schema_snapshot.json.gz), containing table and column names for 416 schemas. The [full predictions](results/unified/predictions.jsonl.gz) contain 57,764 question-variant records per method, including top-ten table names and scores. Inputs come from the previously processed test cohort; this is an exploratory rerun, not an untouched test. The parser has a heuristic fallback and input labels can be imperfect. See the [unified run details](experiments/sqale-training/unified/README.md) and [four inspected error cases](results/unified/ERROR_ANALYSIS.md). Earlier non-unified results are retained for history and should not be mixed with this table.
 
 ## Repository guide
 
 ```text
 data/                         Dataset source and preparation guide
-results/                      Test comparison and BM25 results
+results/                      Unified test results, predictions and snapshot
+  unified/                    Current four-method evaluation and paired analysis
 experiments/
   sqale-training/             Training and development/test evaluation code and reports
     bm25/                    BM25 code and experiment settings
+    unified/                 Shared-input evaluation and analysis scripts
   sqale-full/                Earlier full SQaLe exploration
   sqale-pilot/               Initial small feasibility experiment
 archive/
@@ -100,7 +102,11 @@ archive/
 ```
 
 - [Dataset guide](data/)
-- [Results and four-method comparison](results/)
+- [Current unified results and paired analysis](results/unified/)
+- [Full predictions](results/unified/predictions.jsonl.gz) and [schema snapshot](results/unified/schema_snapshot.json.gz)
+- [Four manually inspected error cases](results/unified/ERROR_ANALYSIS.md) and [40-case review sample](results/unified/review_sample.csv)
+- [Unified evaluation code](experiments/sqale-training/unified/)
+- [Historical results](results/)
 - [BM25 code and settings](experiments/sqale-training/bm25/)
 - [Training code, metadata and development results](experiments/sqale-training/)
 - [Test protocol, leakage audit and limitations](experiments/sqale-training/TEST_REPORT.md)
@@ -108,7 +114,7 @@ archive/
 - [Earlier SQaLe exploration](experiments/sqale-full/)
 - [Previous SQL translation project](archive/cross-schema-sql-translation/)
 
-These are actual folders and files in the repository; the links above are shortcuts. The source dataset, trained checkpoint, and full per-question prediction files are **not** included in GitHub. See the linked experiment READMEs for dependencies and commands; full reproduction requires those artifacts, pinned dependencies, and a verified full-data preparation workflow.
+These are actual folders and files in the repository; the links above are shortcuts. The source datasets and trained checkpoint are **not** included in GitHub; the unified run’s per-question predictions and schema snapshot are included. See the linked experiment READMEs for dependencies and commands; rerunning the neural models requires the pretrained and fine-tuned model files, and reproducing training requires raw data and a verified full-data preparation workflow.
 
 ## Limitations and next steps
 
