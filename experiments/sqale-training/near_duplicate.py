@@ -2,7 +2,8 @@
 import collections, json, re
 from pathlib import Path
 import pyarrow.parquet as pq
-root=Path(__file__).resolve().parent.parent
+here=Path(__file__).resolve().parent
+root=here.parent if here.name=='audit' else here
 ids=set(json.loads((root/'full-run/data/train_question_ids.json').read_text()))
 train=pq.read_table(root/'data/queries_train_0000.parquet',columns=['question_id','questions']).to_pylist()
 test=pq.read_table(root.parent/'sqale-full/data/queries_test.parquet',columns=['question_id','questions']).to_pylist()
