@@ -14,4 +14,4 @@ python experiments/sqale-training/bm25/run_bm25.py \
   --output /path/to/output
 ```
 
-The prior predictions and trained checkpoint are currently local artifacts, not included here. The official test has been explored before and is not a pristine held-out evaluation. Filters still admit some non-question headings, near duplicates may remain, and references are derived from SQL. See [the test report](../TEST_REPORT.md).
+The prior predictions used by this historical BM25 script are not included. The [fine-tuned checkpoint](../../../checkpoints/sqale-finetuned/) and [unified rerun predictions](../../../results/unified/predictions.jsonl.gz) are available. The official test has been explored before and is not a pristine held-out evaluation. Filters still admit some non-question headings, near duplicates may remain, and references are derived from SQL. See [the test report](../TEST_REPORT.md).

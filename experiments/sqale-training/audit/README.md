@@ -1,6 +1,6 @@
 # Local audit of training/development separation and test inputs
 
-Run `python3 experiments/sqale-training/audit/check_inputs.py` from the workspace. It requires `pyarrow` and the local artifacts named in the script. Output: `audit_results.json`. The source data, prediction files and trained checkpoint are not included in GitHub.
+Run `python3 experiments/sqale-training/audit/check_inputs.py` from the workspace. It requires `pyarrow` and the local artifacts named in the script. Output: `audit_results.json`. The source data and original prediction files required by this audit are not included in GitHub. The [fine-tuned checkpoint](../../../checkpoints/sqale-finetuned/) and [unified rerun predictions](../../../results/unified/predictions.jsonl.gz) are included.
 
 ## Training versus development
 

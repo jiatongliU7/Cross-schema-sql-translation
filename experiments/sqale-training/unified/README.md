@@ -6,13 +6,13 @@ Four methods consume one shared, saved schema snapshot of table names and column
 
 - [Summary](../../../results/unified/summary.csv), [paired results](../../../results/unified/paired.csv), [qualitative analysis](../../../results/unified/ERROR_ANALYSIS.md), [40-case review sample](../../../results/unified/review_sample.csv).
 - [Shared schema snapshot](../../../results/unified/schema_snapshot.json.gz) and [run metadata and hashes](../../../results/unified/metadata.json).
-- `run.py` uses the published snapshot and predictions as inputs by default; `--snapshot` and `--predictions` override their paths. Pass `--pretrained` and `--finetuned` to the respective model directories. Model weights are not in this repository. The default output is `work/unified-run/`, avoiding overwriting published results.
+- `run.py` uses the published snapshot and predictions as inputs by default; `--snapshot` and `--predictions` override their paths. The fine-tuned checkpoint defaults to `checkpoints/sqale-finetuned`; pass `--pretrained` to a local pretrained model directory. Either path can be overridden with `--pretrained` and `--finetuned`. The pretrained weights are not included. The default output is `work/unified-run/`, avoiding overwriting published results.
 - `analyze.py --input /path/to/run-output` generates summaries and a fresh review sample in that output directory. It overwrites those generated files; do not point it at manually annotated copies you wish to preserve.
 
-Example (requires Python packages PyTorch, Transformers, NumPy, PyArrow and SQLGlot, plus local pretrained and fine-tuned model files):
+Example (requires Python packages PyTorch, Transformers, NumPy, PyArrow and SQLGlot, plus the pretrained model files and the included fine-tuned checkpoint):
 
 ```bash
-python3 experiments/sqale-training/unified/run.py --pretrained /path/to/pretrained --finetuned /path/to/finetuned
+python3 experiments/sqale-training/unified/run.py --pretrained /path/to/pretrained
 python3 experiments/sqale-training/unified/analyze.py --input work/unified-run
 ```
 

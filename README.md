@@ -60,7 +60,7 @@ All methods rank candidate tables within each schema using the question and the 
 - **Word overlap:** count shared distinct lower-case alphanumeric tokens between the question and each table description.
 - **BM25:** score the question against table descriptions as documents within the schema, using `k1=1.2`, `b=0.75`, and the settings in the [BM25 README](experiments/sqale-training/bm25/README.md). BM25 does not require model training.
 - **Pretrained SBERT:** encode question and table descriptions using `sentence-transformers/all-MiniLM-L6-v2`, then rank by cosine similarity.
-- **Fine-tuned SBERT:** start with the same pretrained model and update it using SQaLe verbose questions. For each training question, the recorded procedure samples a reference table as a positive and a same-schema non-reference table as a negative; it optimizes their similarity scores for one epoch. A non-reference table may nevertheless be a valid alternative. The checkpoint and its metadata are distinct from the pretrained model; the weights themselves are not included here.
+- **Fine-tuned SBERT:** start with the same pretrained model and update it using SQaLe verbose questions. For each training question, the recorded procedure samples a reference table as a positive and a same-schema non-reference table as a negative; it optimizes their similarity scores for one epoch. A non-reference table may nevertheless be a valid alternative. The [fine-tuned checkpoint and metadata](checkpoints/sqale-finetuned/) are included; pretrained weights are obtained separately.
 
 The predicted output is a ranking with scores, not an automatically chosen set of tables. Scores from different methods are not calibrated probabilities and should not be compared directly across methods.
 
@@ -99,6 +99,7 @@ All four methods were rerun on the same saved [schema snapshot](results/unified/
 ## Repository guide
 
 ```text
+checkpoints/                  Fine-tuned SBERT model and metadata
 data/                         Dataset source and preparation guide
 results/                      Unified test results, predictions and snapshot
   unified/                    Current four-method evaluation and paired analysis
@@ -112,6 +113,7 @@ archive/
   cross-schema-sql-translation/  Previous SQL translation project
 ```
 
+- [Fine-tuned SBERT checkpoint](checkpoints/sqale-finetuned/)
 - [Dataset guide](data/)
 - [Current unified results and paired analysis](results/unified/)
 - [Full predictions](results/unified/predictions.jsonl.gz) and [schema snapshot](results/unified/schema_snapshot.json.gz)
@@ -125,7 +127,7 @@ archive/
 - [Earlier SQaLe exploration](experiments/sqale-full/)
 - [Previous SQL translation project](archive/cross-schema-sql-translation/)
 
-These are actual folders and files in the repository; the links above are shortcuts. The source datasets and trained checkpoint are **not** included in GitHub; the unified run’s per-question predictions and schema snapshot are included. See the linked experiment READMEs for dependencies and commands; rerunning the neural models requires the pretrained and fine-tuned model files, and reproducing training requires raw data and a verified full-data preparation workflow.
+These are actual folders and files in the repository; the links above are shortcuts. The fine-tuned checkpoint, unified run’s per-question predictions and schema snapshot are included in GitHub. The source datasets and original pretrained weights are not included. See the linked experiment READMEs for dependencies and commands; rerunning the neural models also requires the pretrained model files, and reproducing training requires raw data and a verified full-data preparation workflow.
 
 ## Limitations and next steps
 

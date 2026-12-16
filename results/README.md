@@ -9,7 +9,7 @@
 - [Four inspected cases](unified/ERROR_ANALYSIS.md) and [40-case review sample](unified/review_sample.csv)
 - [Unified experiment code and details](../experiments/sqale-training/unified/)
 
-The official test set was previously inspected; these are exploratory results. The sample consists of selected declines and does not estimate error prevalence. Model weights are not included.
+The official test set was previously inspected; these are exploratory results. The sample consists of selected declines and does not estimate error prevalence. The [fine-tuned checkpoint](../checkpoints/sqale-finetuned/) is included; the original pretrained weights are obtained separately.
 
 ## Historical results
 
