@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/jiatongliU7/schema-linking-robustness",
+  "commit": "ea04afc1bc2c22ff34d9bbc73cc2ba4db71d976f",
+  "original_queries": "https://huggingface.co/datasets/trl-lab/SQaLe-2-text-to-SQL-Queries",
+  "test_split_revision": null,
+  "sha256": {
+    "predictions.jsonl.gz": "5b8277d627b3b0ff06377fb146bff87a549f0eb86234302e46fb426d1d314bf4",
+    "schema_snapshot.json.gz": "71be2e4a4220b34b47f986e996ca9292383358f52f7b96a08c3112fe577acd3b",
+    "paired.csv": "f04c5e2b12a68e7094e93f8845d81d14ec05bca869793f404f452ab35d0fe6c4",
+    "sqale-test.parquet": "f083b28f62dd414f1c6ac55c0561af28a5acb6fcd48738a5459e524467420d59",
+    "pretrained/model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "finetuned/model.safetensors": "ccd1e940420e621b26de3858345fffe1a7053309a9ab34417a5be27dc6e75d4a"
+  },
+  "canonical_schema_json_sha256": "48ae09862f339e5cd3fddcb52401d82afd9c4f0b2f73068ff04b35ba0fe8498a",
+  "sampling_seed": 4705,
+  "bootstrap_seed": 4705,
+  "bootstrap_draws": 10000,
+  "original_pairs": 7020,
+  "original_schemas": 416,
+  "selected_questions": 120,
+  "selected_schemas": 120,
+  "ranking_records": 6636,
+  "verified_originals": 960,
+  "human_review": "pending",
+  "question_version_records": 1659
+}

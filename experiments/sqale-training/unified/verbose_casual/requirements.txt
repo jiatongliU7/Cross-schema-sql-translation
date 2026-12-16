@@ -1,0 +1,9 @@
+# The summary and crossed analyses need only NumPy.
+numpy==2.2.6
+# The optional figure uses Matplotlib.
+matplotlib==3.10.0
+# Full inference also needs the two local checkpoint directories.
+torch==2.6.0
+transformers==4.49.0
+# Only resampling from the source test split needs DuckDB.
+duckdb==2.0.1

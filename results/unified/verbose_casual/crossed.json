@@ -1,0 +1,338 @@
+{
+  "greeting": {
+    "word_overlap": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    },
+    "bm25": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    },
+    "pretrained_sbert": {
+      "delta_pp": -0.625,
+      "ci_pp": [
+        -1.6666666666666665,
+        0.3124999999999999
+      ],
+      "worse": 3,
+      "better": 1,
+      "tied": 36
+    },
+    "finetuned_sbert": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    }
+  },
+  "verb": {
+    "word_overlap": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    },
+    "bm25": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    },
+    "pretrained_sbert": {
+      "delta_pp": -0.625,
+      "ci_pp": [
+        -3.854166666666667,
+        1.875
+      ],
+      "worse": 3,
+      "better": 4,
+      "tied": 33
+    },
+    "finetuned_sbert": {
+      "delta_pp": -1.25,
+      "ci_pp": [
+        -3.125,
+        0.0
+      ],
+      "worse": 2,
+      "better": 0,
+      "tied": 38
+    }
+  },
+  "entity_drop": {
+    "word_overlap": {
+      "delta_pp": -6.666666666666666,
+      "ci_pp": [
+        -13.333333333333332,
+        -1.6666666666666665
+      ],
+      "worse": 5,
+      "better": 0,
+      "tied": 35
+    },
+    "bm25": {
+      "delta_pp": -8.75,
+      "ci_pp": [
+        -17.083333333333332,
+        -1.6666666666666667
+      ],
+      "worse": 5,
+      "better": 0,
+      "tied": 35
+    },
+    "pretrained_sbert": {
+      "delta_pp": -9.583333333333332,
+      "ci_pp": [
+        -16.666666666666664,
+        -3.645833333333333
+      ],
+      "worse": 11,
+      "better": 0,
+      "tied": 29
+    },
+    "finetuned_sbert": {
+      "delta_pp": -12.916666666666668,
+      "ci_pp": [
+        -19.791666666666668,
+        -6.666666666666667
+      ],
+      "worse": 12,
+      "better": 0,
+      "tied": 28
+    }
+  },
+  "drop_minus_greeting": {
+    "word_overlap": {
+      "delta_pp": -6.666666666666666,
+      "ci_pp": [
+        -13.333333333333332,
+        -1.6666666666666665
+      ],
+      "worse": 5,
+      "better": 0,
+      "tied": 35
+    },
+    "bm25": {
+      "delta_pp": -8.75,
+      "ci_pp": [
+        -17.083333333333332,
+        -1.6666666666666667
+      ],
+      "worse": 5,
+      "better": 0,
+      "tied": 35
+    },
+    "pretrained_sbert": {
+      "delta_pp": -8.958333333333332,
+      "ci_pp": [
+        -16.041666666666664,
+        -3.124999999999999
+      ],
+      "worse": 8,
+      "better": 0,
+      "tied": 32
+    },
+    "finetuned_sbert": {
+      "delta_pp": -12.916666666666668,
+      "ci_pp": [
+        -19.791666666666668,
+        -6.666666666666667
+      ],
+      "worse": 12,
+      "better": 0,
+      "tied": 28
+    }
+  },
+  "drop_minus_verb": {
+    "word_overlap": {
+      "delta_pp": -6.666666666666666,
+      "ci_pp": [
+        -13.333333333333332,
+        -1.6666666666666665
+      ],
+      "worse": 5,
+      "better": 0,
+      "tied": 35
+    },
+    "bm25": {
+      "delta_pp": -8.75,
+      "ci_pp": [
+        -17.083333333333332,
+        -1.6666666666666667
+      ],
+      "worse": 5,
+      "better": 0,
+      "tied": 35
+    },
+    "pretrained_sbert": {
+      "delta_pp": -8.958333333333332,
+      "ci_pp": [
+        -15.833333333333332,
+        -3.3333333333333335
+      ],
+      "worse": 9,
+      "better": 0,
+      "tied": 31
+    },
+    "finetuned_sbert": {
+      "delta_pp": -11.666666666666668,
+      "ci_pp": [
+        -18.75,
+        -5.833333333333333
+      ],
+      "worse": 10,
+      "better": 0,
+      "tied": 30
+    }
+  },
+  "greeting_by_drop": {
+    "word_overlap": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    },
+    "bm25": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    },
+    "pretrained_sbert": {
+      "delta_pp": -1.25,
+      "ci_pp": [
+        -3.333333333333333,
+        0.6249999999999998
+      ],
+      "worse": 3,
+      "better": 1,
+      "tied": 36
+    },
+    "finetuned_sbert": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    }
+  },
+  "verb_by_drop": {
+    "word_overlap": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    },
+    "bm25": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "worse": 0,
+      "better": 0,
+      "tied": 40
+    },
+    "pretrained_sbert": {
+      "delta_pp": 0.41666666666666696,
+      "ci_pp": [
+        -6.041666666666667,
+        5.416666666666666
+      ],
+      "worse": 2,
+      "better": 5,
+      "tied": 33
+    },
+    "finetuned_sbert": {
+      "delta_pp": -2.5,
+      "ci_pp": [
+        -6.25,
+        0.0
+      ],
+      "worse": 2,
+      "better": 0,
+      "tied": 38
+    }
+  },
+  "content_minus_preface": {
+    "word_overlap": {
+      "delta_pp": -6.666666666666666,
+      "ci_pp": [
+        -13.333333333333332,
+        -1.25
+      ],
+      "worse": 5,
+      "better": 0,
+      "tied": 35
+    },
+    "bm25": {
+      "delta_pp": -10.0,
+      "ci_pp": [
+        -18.333333333333336,
+        -2.9166666666666665
+      ],
+      "worse": 6,
+      "better": 0,
+      "tied": 34
+    },
+    "pretrained_sbert": {
+      "delta_pp": -11.041666666666666,
+      "ci_pp": [
+        -19.375,
+        -4.166666666666666
+      ],
+      "worse": 8,
+      "better": 0,
+      "tied": 32
+    },
+    "finetuned_sbert": {
+      "delta_pp": -20.416666666666668,
+      "ci_pp": [
+        -29.593749999999993,
+        -11.666666666666668
+      ],
+      "worse": 15,
+      "better": 0,
+      "tied": 25
+    }
+  }
+}

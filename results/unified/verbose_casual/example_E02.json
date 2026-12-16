@@ -1,0 +1,632 @@
+{
+  "original": {
+    "text": "Find the names of all tasks that belong to the job named 'Backup_DDL_Statements_Beta' and have already been marked as completed.",
+    "tokens": 23,
+    "subwords": 32,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "tasktable",
+          "alertassignment",
+          "backuplogtable",
+          "datatransfertable",
+          "inventorymovementtable"
+        ],
+        "ranks": {
+          "jobtable": 10,
+          "tasktable": 1
+        },
+        "r5": 0.5
+      },
+      "bm25": {
+        "top": [
+          "tasktable",
+          "backuplogtable",
+          "jobdependencytable",
+          "systemlogbackup",
+          "projectmilestones"
+        ],
+        "ranks": {
+          "jobtable": 6,
+          "tasktable": 1
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "tasktable",
+          "taskexecutionlog",
+          "taskdependencies",
+          "projectmilestones",
+          "taskassigneehistory"
+        ],
+        "ranks": {
+          "jobtable": 8,
+          "tasktable": 1
+        },
+        "r5": 0.5
+      },
+      "finetuned_sbert": {
+        "top": [
+          "jobtable",
+          "tasktable",
+          "jobworkflownodes",
+          "taskassignmenttable",
+          "taskexecutionlog"
+        ],
+        "ranks": {
+          "jobtable": 1,
+          "tasktable": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "casual": {
+    "text": "Could you grab the names of all the tasks that are part of the 'Backup_DDL_Statements_Beta' job and are already marked as done?",
+    "tokens": 25,
+    "subwords": 34,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "backuplogtable",
+          "eventparticipationtable",
+          "jobdependencytable",
+          "joblogtable",
+          "jobprioritylist"
+        ],
+        "ranks": {
+          "jobtable": 7,
+          "tasktable": 11
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "backuplogtable",
+          "eventparticipationtable",
+          "jobdependencytable",
+          "systemlogbackup",
+          "jobtable"
+        ],
+        "ranks": {
+          "jobtable": 5,
+          "tasktable": 10
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "taskexecutionlog",
+          "systemlogbackup",
+          "projectmilestones",
+          "backuplogtable",
+          "taskdependencies"
+        ],
+        "ranks": {
+          "jobtable": 14,
+          "tasktable": 6
+        },
+        "r5": 0.0
+      },
+      "finetuned_sbert": {
+        "top": [
+          "tasktable",
+          "jobtable",
+          "taskassignmenttable",
+          "taskexecutionlog",
+          "jobworkflownodes"
+        ],
+        "ranks": {
+          "jobtable": 2,
+          "tasktable": 1
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "hello": {
+    "text": "Hello, could you grab the names of all the tasks that are part of the 'Backup_DDL_Statements_Beta' job and are already marked as done?",
+    "tokens": 26,
+    "subwords": 36,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "backuplogtable",
+          "eventparticipationtable",
+          "jobdependencytable",
+          "joblogtable",
+          "jobprioritylist"
+        ],
+        "ranks": {
+          "jobtable": 7,
+          "tasktable": 11
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "backuplogtable",
+          "eventparticipationtable",
+          "jobdependencytable",
+          "systemlogbackup",
+          "jobtable"
+        ],
+        "ranks": {
+          "jobtable": 5,
+          "tasktable": 10
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "taskexecutionlog",
+          "systemlogbackup",
+          "backuplogtable",
+          "projectmilestones",
+          "taskdependencies"
+        ],
+        "ranks": {
+          "jobtable": 14,
+          "tasktable": 7
+        },
+        "r5": 0.0
+      },
+      "finetuned_sbert": {
+        "top": [
+          "tasktable",
+          "jobtable",
+          "taskassignmenttable",
+          "taskexecutionlog",
+          "jobworkflownodes"
+        ],
+        "ranks": {
+          "jobtable": 2,
+          "tasktable": 1
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "hey": {
+    "text": "Hey, could you grab the names of all the tasks that are part of the 'Backup_DDL_Statements_Beta' job and are already marked as done?",
+    "tokens": 26,
+    "subwords": 36,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "backuplogtable",
+          "eventparticipationtable",
+          "jobdependencytable",
+          "joblogtable",
+          "jobprioritylist"
+        ],
+        "ranks": {
+          "jobtable": 7,
+          "tasktable": 11
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "backuplogtable",
+          "eventparticipationtable",
+          "jobdependencytable",
+          "systemlogbackup",
+          "jobtable"
+        ],
+        "ranks": {
+          "jobtable": 5,
+          "tasktable": 10
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "taskexecutionlog",
+          "systemlogbackup",
+          "backuplogtable",
+          "projectmilestones",
+          "taskdependencies"
+        ],
+        "ranks": {
+          "jobtable": 14,
+          "tasktable": 8
+        },
+        "r5": 0.0
+      },
+      "finetuned_sbert": {
+        "top": [
+          "jobtable",
+          "tasktable",
+          "taskassignmenttable",
+          "taskexecutionlog",
+          "jobworkflownodes"
+        ],
+        "ranks": {
+          "jobtable": 1,
+          "tasktable": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "verb": {
+    "text": "Retrieve the names of all tasks that belong to the job named 'Backup_DDL_Statements_Beta' and have already been marked as completed.",
+    "tokens": 23,
+    "subwords": 32,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "tasktable",
+          "alertassignment",
+          "backuplogtable",
+          "datatransfertable",
+          "inventorymovementtable"
+        ],
+        "ranks": {
+          "jobtable": 10,
+          "tasktable": 1
+        },
+        "r5": 0.5
+      },
+      "bm25": {
+        "top": [
+          "tasktable",
+          "backuplogtable",
+          "jobdependencytable",
+          "systemlogbackup",
+          "projectmilestones"
+        ],
+        "ranks": {
+          "jobtable": 6,
+          "tasktable": 1
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "taskexecutionlog",
+          "tasktable",
+          "backuplogtable",
+          "projectmilestones",
+          "taskdependencies"
+        ],
+        "ranks": {
+          "jobtable": 8,
+          "tasktable": 2
+        },
+        "r5": 0.5
+      },
+      "finetuned_sbert": {
+        "top": [
+          "jobtable",
+          "tasktable",
+          "jobworkflownodes",
+          "taskassignmenttable",
+          "taskexecutionlog"
+        ],
+        "ranks": {
+          "jobtable": 1,
+          "tasktable": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "entity_drop": {
+    "text": "Find the names of all tasks that belong to 'Backup_DDL_Statements_Beta' and have already been marked as completed.",
+    "tokens": 20,
+    "subwords": 29,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "alertassignment",
+          "backuplogtable",
+          "datatransfertable",
+          "inventorymovementtable",
+          "projectmilestones"
+        ],
+        "ranks": {
+          "jobtable": 55,
+          "tasktable": 8
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "backuplogtable",
+          "systemlogbackup",
+          "projectmilestones",
+          "tasktable",
+          "resourcetable"
+        ],
+        "ranks": {
+          "jobtable": 55,
+          "tasktable": 4
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "projectmilestones",
+          "taskexecutionlog",
+          "tasktable",
+          "taskdependencies",
+          "backuplogtable"
+        ],
+        "ranks": {
+          "jobtable": 23,
+          "tasktable": 3
+        },
+        "r5": 0.5
+      },
+      "finetuned_sbert": {
+        "top": [
+          "tasktable",
+          "taskassignmenttable",
+          "taskexecutionlog",
+          "projectmilestones",
+          "taskassigneehistory"
+        ],
+        "ranks": {
+          "jobtable": 6,
+          "tasktable": 1
+        },
+        "r5": 0.5
+      }
+    }
+  },
+  "relation": {
+    "text": "Find the names of all tasks that fall under the job named 'Backup_DDL_Statements_Beta' and have already been marked as completed.",
+    "tokens": 23,
+    "subwords": 32,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "tasktable",
+          "backuplogtable",
+          "jobdependencytable",
+          "joblogtable",
+          "jobprioritylist"
+        ],
+        "ranks": {
+          "jobtable": 7,
+          "tasktable": 1
+        },
+        "r5": 0.5
+      },
+      "bm25": {
+        "top": [
+          "tasktable",
+          "backuplogtable",
+          "jobdependencytable",
+          "systemlogbackup",
+          "projectmilestones"
+        ],
+        "ranks": {
+          "jobtable": 6,
+          "tasktable": 1
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "taskexecutionlog",
+          "tasktable",
+          "projectmilestones",
+          "taskdependencies",
+          "taskassigneehistory"
+        ],
+        "ranks": {
+          "jobtable": 11,
+          "tasktable": 2
+        },
+        "r5": 0.5
+      },
+      "finetuned_sbert": {
+        "top": [
+          "jobtable",
+          "tasktable",
+          "taskassignmenttable",
+          "jobworkflownodes",
+          "taskexecutionlog"
+        ],
+        "ranks": {
+          "jobtable": 1,
+          "tasktable": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "condition": {
+    "text": "Find the names of all tasks that belong to the job named 'Backup_DDL_Statements_Beta' and have already been marked as finished.",
+    "tokens": 23,
+    "subwords": 32,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "alertassignment",
+          "backuplogtable",
+          "datatransfertable",
+          "inventorymovementtable",
+          "jobdependencytable"
+        ],
+        "ranks": {
+          "jobtable": 9,
+          "tasktable": 14
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "backuplogtable",
+          "jobdependencytable",
+          "systemlogbackup",
+          "jobtable",
+          "resourcetable"
+        ],
+        "ranks": {
+          "jobtable": 4,
+          "tasktable": 13
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "taskexecutionlog",
+          "tasktable",
+          "taskdependencies",
+          "projectmilestones",
+          "taskassigneehistory"
+        ],
+        "ranks": {
+          "jobtable": 8,
+          "tasktable": 2
+        },
+        "r5": 0.5
+      },
+      "finetuned_sbert": {
+        "top": [
+          "jobtable",
+          "tasktable",
+          "jobworkflownodes",
+          "taskassignmenttable",
+          "taskexecutionlog"
+        ],
+        "ranks": {
+          "jobtable": 1,
+          "tasktable": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "condition_drop": {
+    "text": "Find the names of all tasks that belong to the job named 'Backup_DDL_Statements_Beta'.",
+    "tokens": 16,
+    "subwords": 25,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "alertassignment",
+          "backuplogtable",
+          "datatransfertable",
+          "inventorymovementtable",
+          "jobdependencytable"
+        ],
+        "ranks": {
+          "jobtable": 9,
+          "tasktable": 14
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "backuplogtable",
+          "jobdependencytable",
+          "systemlogbackup",
+          "jobtable",
+          "resourcetable"
+        ],
+        "ranks": {
+          "jobtable": 4,
+          "tasktable": 13
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "taskexecutionlog",
+          "taskdependencies",
+          "backuplogtable",
+          "jobresourcetable",
+          "tasktable"
+        ],
+        "ranks": {
+          "jobtable": 6,
+          "tasktable": 5
+        },
+        "r5": 0.5
+      },
+      "finetuned_sbert": {
+        "top": [
+          "jobtable",
+          "tasktable",
+          "taskassignmenttable",
+          "jobworkflownodes",
+          "jobresourcetable"
+        ],
+        "ranks": {
+          "jobtable": 1,
+          "tasktable": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "relation_and_entity_drop": {
+    "text": "Find the names of all tasks that have already been marked as completed.",
+    "tokens": 13,
+    "subwords": 16,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "projectmilestones",
+          "tasktable",
+          "accesspolicyviolations",
+          "accessrequesttable",
+          "accesstable"
+        ],
+        "ranks": {
+          "jobtable": 53,
+          "tasktable": 2
+        },
+        "r5": 0.5
+      },
+      "bm25": {
+        "top": [
+          "projectmilestones",
+          "tasktable",
+          "accesspolicyviolations",
+          "accessrequesttable",
+          "accesstable"
+        ],
+        "ranks": {
+          "jobtable": 53,
+          "tasktable": 2
+        },
+        "r5": 0.5
+      },
+      "pretrained_sbert": {
+        "top": [
+          "tasktable",
+          "taskassigneehistory",
+          "taskdependencies",
+          "taskexecutionlog",
+          "taskassignmenttable"
+        ],
+        "ranks": {
+          "jobtable": 9,
+          "tasktable": 1
+        },
+        "r5": 0.5
+      },
+      "finetuned_sbert": {
+        "top": [
+          "tasktable",
+          "taskassignmenttable",
+          "taskexecutionlog",
+          "projectmilestones",
+          "jobtable"
+        ],
+        "ranks": {
+          "jobtable": 5,
+          "tasktable": 1
+        },
+        "r5": 1.0
+      }
+    }
+  }
+}

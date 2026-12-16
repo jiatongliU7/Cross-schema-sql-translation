@@ -96,6 +96,14 @@ For example, fine-tuned SBERT drops from 90.54% to 70.84% for the paired short-a
 
 All four methods were rerun on the same saved [schema snapshot](results/unified/schema_snapshot.json.gz), containing table and column names for 416 schemas. The [full predictions](results/unified/predictions.jsonl.gz) contain 57,764 question-variant records per method, including top-ten table names and scores. Inputs come from the previously processed test cohort; this is an exploratory rerun, not an untouched test. The parser has a heuristic fallback and input labels can be imperfect. See the [unified run details](experiments/sqale-training/unified/README.md) and [four inspected error cases](results/unified/ERROR_ANALYSIS.md). Earlier non-unified results are retained for history and should not be mixed with this table.
 
+### Verbose vs. Casual Question Wording Analysis
+
+Across 7,020 matched pairs, Casual questions averaged 34.38 tokens and Verbose questions averaged 33.26. Casual questions shared fewer distinct tokens with table and column names on average (5.44 vs. 6.64). Fine-tuned SBERT's table Recall@5 fell from 90.54% to 87.37%. The controlled edits are exploratory and await independent human review.
+
+- [Question length, lexical overlap and examples](results/unified/verbose_casual/WORDING.md)
+- [Controlled edits on 120 questions and results for all four methods](results/unified/verbose_casual/README.md)
+- [Experiment code and reproduction guide](experiments/sqale-training/unified/verbose_casual/README.md)
+
 ## Repository guide
 
 ```text

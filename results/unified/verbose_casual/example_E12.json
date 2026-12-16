@@ -1,0 +1,672 @@
+{
+  "original": {
+    "text": "List the name and type of all locations that are associated with the event named 'Summer Conference Summit'.",
+    "tokens": 18,
+    "subwords": 23,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "award",
+          "event",
+          "location",
+          "user_event_interest",
+          "category"
+        ],
+        "ranks": {
+          "event": 2,
+          "event_location": 12,
+          "location": 3
+        },
+        "r5": 0.6666666666666666
+      },
+      "bm25": {
+        "top": [
+          "user_event_interest",
+          "location",
+          "event",
+          "event_language",
+          "event_location"
+        ],
+        "ranks": {
+          "event": 3,
+          "event_location": 5,
+          "location": 2
+        },
+        "r5": 1.0
+      },
+      "pretrained_sbert": {
+        "top": [
+          "event_location",
+          "event",
+          "event_registration",
+          "award_nomination",
+          "user_invitation"
+        ],
+        "ranks": {
+          "event": 2,
+          "event_location": 1,
+          "location": 11
+        },
+        "r5": 0.6666666666666666
+      },
+      "finetuned_sbert": {
+        "top": [
+          "event",
+          "location",
+          "event_location",
+          "entity_location",
+          "platform"
+        ],
+        "ranks": {
+          "event": 1,
+          "event_location": 3,
+          "location": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "casual": {
+    "text": "Can you list the names and types of all the spots linked to the 'Summer Conference Summit'?",
+    "tokens": 17,
+    "subwords": 22,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "product_movement",
+          "stock_transfer",
+          "availability",
+          "award",
+          "award_nomination"
+        ],
+        "ranks": {
+          "event": 25,
+          "event_location": 27,
+          "location": 35
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "product_movement",
+          "stock_transfer",
+          "availability",
+          "award",
+          "award_nomination"
+        ],
+        "ranks": {
+          "event": 25,
+          "event_location": 27,
+          "location": 35
+        },
+        "r5": 0.0
+      },
+      "pretrained_sbert": {
+        "top": [
+          "award_nomination",
+          "content_moderation",
+          "user_invitation",
+          "event_location",
+          "event"
+        ],
+        "ranks": {
+          "event": 5,
+          "event_location": 4,
+          "location": 29
+        },
+        "r5": 0.6666666666666666
+      },
+      "finetuned_sbert": {
+        "top": [
+          "location",
+          "genre",
+          "platform",
+          "entity",
+          "entity_location"
+        ],
+        "ranks": {
+          "event": 9,
+          "event_location": 8,
+          "location": 1
+        },
+        "r5": 0.3333333333333333
+      }
+    }
+  },
+  "hello": {
+    "text": "Hello, could you list the names and types of all the spots linked to the 'Summer Conference Summit'?",
+    "tokens": 18,
+    "subwords": 24,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "product_movement",
+          "stock_transfer",
+          "availability",
+          "award",
+          "award_nomination"
+        ],
+        "ranks": {
+          "event": 25,
+          "event_location": 27,
+          "location": 35
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "product_movement",
+          "stock_transfer",
+          "availability",
+          "award",
+          "award_nomination"
+        ],
+        "ranks": {
+          "event": 25,
+          "event_location": 27,
+          "location": 35
+        },
+        "r5": 0.0
+      },
+      "pretrained_sbert": {
+        "top": [
+          "award_nomination",
+          "content_moderation",
+          "user_invitation",
+          "event_location",
+          "event"
+        ],
+        "ranks": {
+          "event": 5,
+          "event_location": 4,
+          "location": 14
+        },
+        "r5": 0.6666666666666666
+      },
+      "finetuned_sbert": {
+        "top": [
+          "location",
+          "genre",
+          "platform",
+          "entity",
+          "product"
+        ],
+        "ranks": {
+          "event": 8,
+          "event_location": 10,
+          "location": 1
+        },
+        "r5": 0.3333333333333333
+      }
+    }
+  },
+  "hey": {
+    "text": "Hey, could you list the names and types of all the spots linked to the 'Summer Conference Summit'?",
+    "tokens": 18,
+    "subwords": 24,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "product_movement",
+          "stock_transfer",
+          "availability",
+          "award",
+          "award_nomination"
+        ],
+        "ranks": {
+          "event": 25,
+          "event_location": 27,
+          "location": 35
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "product_movement",
+          "stock_transfer",
+          "availability",
+          "award",
+          "award_nomination"
+        ],
+        "ranks": {
+          "event": 25,
+          "event_location": 27,
+          "location": 35
+        },
+        "r5": 0.0
+      },
+      "pretrained_sbert": {
+        "top": [
+          "award_nomination",
+          "content_moderation",
+          "user_invitation",
+          "event_location",
+          "event"
+        ],
+        "ranks": {
+          "event": 5,
+          "event_location": 4,
+          "location": 16
+        },
+        "r5": 0.6666666666666666
+      },
+      "finetuned_sbert": {
+        "top": [
+          "location",
+          "genre",
+          "platform",
+          "entity",
+          "product"
+        ],
+        "ranks": {
+          "event": 8,
+          "event_location": 11,
+          "location": 1
+        },
+        "r5": 0.3333333333333333
+      }
+    }
+  },
+  "verb": {
+    "text": "Show the name and type of all locations that are associated with the event named 'Summer Conference Summit'.",
+    "tokens": 18,
+    "subwords": 23,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "award",
+          "event",
+          "location",
+          "user_event_interest",
+          "category"
+        ],
+        "ranks": {
+          "event": 2,
+          "event_location": 12,
+          "location": 3
+        },
+        "r5": 0.6666666666666666
+      },
+      "bm25": {
+        "top": [
+          "user_event_interest",
+          "location",
+          "event",
+          "event_language",
+          "event_location"
+        ],
+        "ranks": {
+          "event": 3,
+          "event_location": 5,
+          "location": 2
+        },
+        "r5": 1.0
+      },
+      "pretrained_sbert": {
+        "top": [
+          "event_location",
+          "award_nomination",
+          "event",
+          "event_registration",
+          "user_invitation"
+        ],
+        "ranks": {
+          "event": 3,
+          "event_location": 1,
+          "location": 7
+        },
+        "r5": 0.6666666666666666
+      },
+      "finetuned_sbert": {
+        "top": [
+          "event",
+          "location",
+          "event_location",
+          "entity_location",
+          "platform"
+        ],
+        "ranks": {
+          "event": 1,
+          "event_location": 3,
+          "location": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "entity_drop": {
+    "text": "List the name and type of all locations that are associated with 'Summer Conference Summit'.",
+    "tokens": 15,
+    "subwords": 20,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "award",
+          "location",
+          "category",
+          "collaboration_type",
+          "content_flag"
+        ],
+        "ranks": {
+          "event": 9,
+          "event_location": 44,
+          "location": 2
+        },
+        "r5": 0.3333333333333333
+      },
+      "bm25": {
+        "top": [
+          "location",
+          "award",
+          "collaboration_type",
+          "genre",
+          "role"
+        ],
+        "ranks": {
+          "event": 15,
+          "event_location": 44,
+          "location": 1
+        },
+        "r5": 0.3333333333333333
+      },
+      "pretrained_sbert": {
+        "top": [
+          "event_location",
+          "award_nomination",
+          "user_invitation",
+          "event_registration",
+          "content_moderation"
+        ],
+        "ranks": {
+          "event": 7,
+          "event_location": 1,
+          "location": 6
+        },
+        "r5": 0.3333333333333333
+      },
+      "finetuned_sbert": {
+        "top": [
+          "location",
+          "entity_location",
+          "event_location",
+          "genre",
+          "platform"
+        ],
+        "ranks": {
+          "event": 17,
+          "event_location": 3,
+          "location": 1
+        },
+        "r5": 0.6666666666666666
+      }
+    }
+  },
+  "restored": {
+    "text": "Can you list the names and types of all the spots linked to the event named 'Summer Conference Summit'?",
+    "tokens": 19,
+    "subwords": 24,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "event",
+          "event_language",
+          "event_location",
+          "event_registration",
+          "event_subscription"
+        ],
+        "ranks": {
+          "event": 1,
+          "event_location": 3,
+          "location": 37
+        },
+        "r5": 0.6666666666666666
+      },
+      "bm25": {
+        "top": [
+          "event_language",
+          "event_location",
+          "event_tag",
+          "event_registration",
+          "event_subscription"
+        ],
+        "ranks": {
+          "event": 9,
+          "event_location": 2,
+          "location": 37
+        },
+        "r5": 0.3333333333333333
+      },
+      "pretrained_sbert": {
+        "top": [
+          "award_nomination",
+          "event",
+          "event_location",
+          "content_moderation",
+          "user_invitation"
+        ],
+        "ranks": {
+          "event": 2,
+          "event_location": 3,
+          "location": 21
+        },
+        "r5": 0.6666666666666666
+      },
+      "finetuned_sbert": {
+        "top": [
+          "event",
+          "location",
+          "event_location",
+          "platform",
+          "genre"
+        ],
+        "ranks": {
+          "event": 1,
+          "event_location": 3,
+          "location": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "neutral": {
+    "text": "Can you list the names and types of all the spots linked to the one named 'Summer Conference Summit'?",
+    "tokens": 19,
+    "subwords": 24,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "product_movement",
+          "stock_transfer",
+          "availability",
+          "award",
+          "award_nomination"
+        ],
+        "ranks": {
+          "event": 25,
+          "event_location": 27,
+          "location": 35
+        },
+        "r5": 0.0
+      },
+      "bm25": {
+        "top": [
+          "product_movement",
+          "stock_transfer",
+          "availability",
+          "award",
+          "award_nomination"
+        ],
+        "ranks": {
+          "event": 25,
+          "event_location": 27,
+          "location": 35
+        },
+        "r5": 0.0
+      },
+      "pretrained_sbert": {
+        "top": [
+          "award_nomination",
+          "content_moderation",
+          "event_location",
+          "event",
+          "user_invitation"
+        ],
+        "ranks": {
+          "event": 4,
+          "event_location": 3,
+          "location": 17
+        },
+        "r5": 0.6666666666666666
+      },
+      "finetuned_sbert": {
+        "top": [
+          "location",
+          "genre",
+          "platform",
+          "entity",
+          "product"
+        ],
+        "ranks": {
+          "event": 10,
+          "event_location": 14,
+          "location": 1
+        },
+        "r5": 0.3333333333333333
+      }
+    }
+  },
+  "event_called": {
+    "text": "Can you list the names and types of all the spots linked to the event called 'Summer Conference Summit'?",
+    "tokens": 19,
+    "subwords": 24,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "event",
+          "event_language",
+          "event_location",
+          "event_registration",
+          "event_subscription"
+        ],
+        "ranks": {
+          "event": 1,
+          "event_location": 3,
+          "location": 37
+        },
+        "r5": 0.6666666666666666
+      },
+      "bm25": {
+        "top": [
+          "event_language",
+          "event_location",
+          "event_tag",
+          "event_registration",
+          "event_subscription"
+        ],
+        "ranks": {
+          "event": 9,
+          "event_location": 2,
+          "location": 37
+        },
+        "r5": 0.3333333333333333
+      },
+      "pretrained_sbert": {
+        "top": [
+          "award_nomination",
+          "event",
+          "event_location",
+          "content_moderation",
+          "user_invitation"
+        ],
+        "ranks": {
+          "event": 2,
+          "event_location": 3,
+          "location": 21
+        },
+        "r5": 0.6666666666666666
+      },
+      "finetuned_sbert": {
+        "top": [
+          "event",
+          "location",
+          "event_location",
+          "platform",
+          "genre"
+        ],
+        "ranks": {
+          "event": 1,
+          "event_location": 3,
+          "location": 2
+        },
+        "r5": 1.0
+      }
+    }
+  },
+  "event_only": {
+    "text": "Can you list the names and types of all the spots linked to the event 'Summer Conference Summit'?",
+    "tokens": 18,
+    "subwords": 23,
+    "methods": {
+      "word_overlap": {
+        "top": [
+          "event",
+          "event_language",
+          "event_location",
+          "event_registration",
+          "event_subscription"
+        ],
+        "ranks": {
+          "event": 1,
+          "event_location": 3,
+          "location": 37
+        },
+        "r5": 0.6666666666666666
+      },
+      "bm25": {
+        "top": [
+          "event_language",
+          "event_location",
+          "event_tag",
+          "event_registration",
+          "event_subscription"
+        ],
+        "ranks": {
+          "event": 9,
+          "event_location": 2,
+          "location": 37
+        },
+        "r5": 0.3333333333333333
+      },
+      "pretrained_sbert": {
+        "top": [
+          "award_nomination",
+          "content_moderation",
+          "event",
+          "event_location",
+          "user_invitation"
+        ],
+        "ranks": {
+          "event": 3,
+          "event_location": 4,
+          "location": 21
+        },
+        "r5": 0.6666666666666666
+      },
+      "finetuned_sbert": {
+        "top": [
+          "event",
+          "location",
+          "event_location",
+          "platform",
+          "genre"
+        ],
+        "ranks": {
+          "event": 1,
+          "event_location": 3,
+          "location": 2
+        },
+        "r5": 1.0
+      }
+    }
+  }
+}

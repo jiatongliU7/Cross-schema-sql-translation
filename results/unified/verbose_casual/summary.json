@@ -1,0 +1,1298 @@
+{
+  "natural": {
+    "n": 120,
+    "matched_words": 11,
+    "matched_subwords": 14,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5651388888888889,
+        "after": 0.4806944444444445,
+        "delta_pp": -8.444444444444445,
+        "ci_pp": [
+          -13.444444444444446,
+          -3.9302083333333377
+        ],
+        "worse": 22,
+        "tie": 92,
+        "better": 6,
+        "initial_full": 41,
+        "failed_full": 9,
+        "conditional_failure": 0.21951219512195122
+      },
+      "bm25": {
+        "before": 0.6234722222222222,
+        "after": 0.5695833333333334,
+        "delta_pp": -5.388888888888888,
+        "ci_pp": [
+          -9.86111111111111,
+          -1.333333333333333
+        ],
+        "worse": 16,
+        "tie": 100,
+        "better": 4,
+        "initial_full": 49,
+        "failed_full": 8,
+        "conditional_failure": 0.16326530612244897
+      },
+      "pretrained_sbert": {
+        "before": 0.6980555555555555,
+        "after": 0.6501388888888889,
+        "delta_pp": -4.791666666666667,
+        "ci_pp": [
+          -9.097222222222221,
+          -0.6944444444444448
+        ],
+        "worse": 17,
+        "tie": 95,
+        "better": 8,
+        "initial_full": 57,
+        "failed_full": 10,
+        "conditional_failure": 0.17543859649122806
+      },
+      "finetuned_sbert": {
+        "before": 0.8881944444444444,
+        "after": 0.8388888888888888,
+        "delta_pp": -4.930555555555556,
+        "ci_pp": [
+          -8.541666666666664,
+          -1.527777777777778
+        ],
+        "worse": 19,
+        "tie": 95,
+        "better": 6,
+        "initial_full": 90,
+        "failed_full": 14,
+        "conditional_failure": 0.15555555555555556
+      }
+    },
+    "ft_vs_pre_pp": -0.13888888888888928,
+    "ft_vs_pre_ci": [
+      -5.347222222222221,
+      5.208333333333333
+    ]
+  },
+  "greeting": {
+    "n": 120,
+    "matched_words": 120,
+    "matched_subwords": 120,
+    "methods": {
+      "word_overlap": {
+        "before": 0.4806944444444445,
+        "after": 0.4806944444444445,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 120,
+        "better": 0,
+        "initial_full": 34,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.5695833333333334,
+        "after": 0.5695833333333334,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 120,
+        "better": 0,
+        "initial_full": 44,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.6418055555555555,
+        "after": 0.6397222222222222,
+        "delta_pp": -0.20833333333333334,
+        "ci_pp": [
+          -1.4583333333333333,
+          1.0416666666666667
+        ],
+        "worse": 2,
+        "tie": 117,
+        "better": 1,
+        "initial_full": 50,
+        "failed_full": 2,
+        "conditional_failure": 0.04
+      },
+      "finetuned_sbert": {
+        "before": 0.8534722222222222,
+        "after": 0.8493055555555554,
+        "delta_pp": -0.41666666666666674,
+        "ci_pp": [
+          -2.0833333333333335,
+          1.1111111111111112
+        ],
+        "worse": 3,
+        "tie": 115,
+        "better": 2,
+        "initial_full": 85,
+        "failed_full": 3,
+        "conditional_failure": 0.03529411764705882
+      }
+    },
+    "ft_vs_pre_pp": -0.2083333333333334,
+    "ft_vs_pre_ci": [
+      -2.291666666666667,
+      1.8055555555555558
+    ]
+  },
+  "modal": {
+    "n": 120,
+    "matched_words": 120,
+    "matched_subwords": 120,
+    "methods": {
+      "word_overlap": {
+        "before": 0.4806944444444445,
+        "after": 0.4806944444444445,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 120,
+        "better": 0,
+        "initial_full": 34,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.5695833333333334,
+        "after": 0.5695833333333334,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 120,
+        "better": 0,
+        "initial_full": 44,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.6490277777777778,
+        "after": 0.6584722222222222,
+        "delta_pp": 0.9444444444444443,
+        "ci_pp": [
+          -0.1666666666666667,
+          2.361111111111111
+        ],
+        "worse": 1,
+        "tie": 116,
+        "better": 3,
+        "initial_full": 52,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "finetuned_sbert": {
+        "before": 0.8402777777777778,
+        "after": 0.836111111111111,
+        "delta_pp": -0.4166666666666667,
+        "ci_pp": [
+          -1.6666666666666667,
+          0.5555555555555555
+        ],
+        "worse": 2,
+        "tie": 117,
+        "better": 1,
+        "initial_full": 82,
+        "failed_full": 1,
+        "conditional_failure": 0.012195121951219513
+      }
+    },
+    "ft_vs_pre_pp": -1.361111111111111,
+    "ft_vs_pre_ci": [
+      -3.1944444444444438,
+      0.22222222222222232
+    ]
+  },
+  "politeness": {
+    "n": 120,
+    "matched_words": 0,
+    "matched_subwords": 0,
+    "methods": {
+      "word_overlap": {
+        "before": 0.4806944444444445,
+        "after": 0.4806944444444445,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 120,
+        "better": 0,
+        "initial_full": 34,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.5695833333333334,
+        "after": 0.5695833333333334,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 120,
+        "better": 0,
+        "initial_full": 44,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.6490277777777778,
+        "after": 0.6369444444444443,
+        "delta_pp": -1.2083333333333333,
+        "ci_pp": [
+          -3.0416666666666665,
+          0.4166666666666667
+        ],
+        "worse": 5,
+        "tie": 114,
+        "better": 1,
+        "initial_full": 52,
+        "failed_full": 4,
+        "conditional_failure": 0.07692307692307693
+      },
+      "finetuned_sbert": {
+        "before": 0.8402777777777778,
+        "after": 0.8458333333333333,
+        "delta_pp": 0.5555555555555555,
+        "ci_pp": [
+          -0.5555555555555556,
+          1.666666666666667
+        ],
+        "worse": 1,
+        "tie": 116,
+        "better": 3,
+        "initial_full": 82,
+        "failed_full": 1,
+        "conditional_failure": 0.012195121951219513
+      }
+    },
+    "ft_vs_pre_pp": 1.7638888888888888,
+    "ft_vs_pre_ci": [
+      -0.19444444444444434,
+      3.8475694444444395
+    ]
+  },
+  "verb": {
+    "n": 120,
+    "matched_words": 120,
+    "matched_subwords": 120,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5651388888888889,
+        "after": 0.5609722222222222,
+        "delta_pp": -0.4166666666666667,
+        "ci_pp": [
+          -1.25,
+          0.0
+        ],
+        "worse": 1,
+        "tie": 119,
+        "better": 0,
+        "initial_full": 41,
+        "failed_full": 1,
+        "conditional_failure": 0.024390243902439025
+      },
+      "bm25": {
+        "before": 0.6234722222222222,
+        "after": 0.6234722222222222,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 120,
+        "better": 0,
+        "initial_full": 49,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.6980555555555555,
+        "after": 0.6980555555555555,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          -1.6666666666666667,
+          1.6666666666666667
+        ],
+        "worse": 2,
+        "tie": 116,
+        "better": 2,
+        "initial_full": 57,
+        "failed_full": 2,
+        "conditional_failure": 0.03508771929824561
+      },
+      "finetuned_sbert": {
+        "before": 0.8881944444444444,
+        "after": 0.8840277777777777,
+        "delta_pp": -0.4166666666666667,
+        "ci_pp": [
+          -1.25,
+          0.0
+        ],
+        "worse": 1,
+        "tie": 119,
+        "better": 0,
+        "initial_full": 90,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      }
+    },
+    "ft_vs_pre_pp": -0.4166666666666667,
+    "ft_vs_pre_ci": [
+      -2.0833333333333335,
+      1.25
+    ]
+  },
+  "shorten": {
+    "n": 120,
+    "matched_words": 0,
+    "matched_subwords": 0,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5609722222222222,
+        "after": 0.5651388888888889,
+        "delta_pp": 0.4166666666666667,
+        "ci_pp": [
+          0.0,
+          1.25
+        ],
+        "worse": 0,
+        "tie": 119,
+        "better": 1,
+        "initial_full": 41,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.6165277777777778,
+        "after": 0.6234722222222222,
+        "delta_pp": 0.6944444444444444,
+        "ci_pp": [
+          0.0,
+          1.8055555555555556
+        ],
+        "worse": 0,
+        "tie": 118,
+        "better": 2,
+        "initial_full": 49,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.7036111111111112,
+        "after": 0.6980555555555555,
+        "delta_pp": -0.5555555555555555,
+        "ci_pp": [
+          -2.0833333333333335,
+          0.5555555555555556
+        ],
+        "worse": 2,
+        "tie": 117,
+        "better": 1,
+        "initial_full": 58,
+        "failed_full": 2,
+        "conditional_failure": 0.034482758620689655
+      },
+      "finetuned_sbert": {
+        "before": 0.8798611111111111,
+        "after": 0.8881944444444444,
+        "delta_pp": 0.8333333333333334,
+        "ci_pp": [
+          -0.8333333333333334,
+          2.5
+        ],
+        "worse": 1,
+        "tie": 116,
+        "better": 3,
+        "initial_full": 89,
+        "failed_full": 1,
+        "conditional_failure": 0.011235955056179775
+      }
+    },
+    "ft_vs_pre_pp": 1.3888888888888888,
+    "ft_vs_pre_ci": [
+      -0.5555555555555556,
+      3.4722222222222223
+    ]
+  },
+  "threshold": {
+    "n": 40,
+    "matched_words": 40,
+    "matched_subwords": 40,
+    "methods": {
+      "word_overlap": {
+        "before": 0.6604166666666667,
+        "after": 0.6604166666666667,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 40,
+        "better": 0,
+        "initial_full": 18,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.7104166666666666,
+        "after": 0.7104166666666666,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 40,
+        "better": 0,
+        "initial_full": 21,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.7458333333333333,
+        "after": 0.7458333333333333,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 40,
+        "better": 0,
+        "initial_full": 22,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "finetuned_sbert": {
+        "before": 0.85,
+        "after": 0.8625,
+        "delta_pp": 1.25,
+        "ci_pp": [
+          0.0,
+          3.75
+        ],
+        "worse": 0,
+        "tie": 39,
+        "better": 1,
+        "initial_full": 27,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      }
+    },
+    "ft_vs_pre_pp": 1.25,
+    "ft_vs_pre_ci": [
+      0.0,
+      3.75
+    ]
+  },
+  "opposite": {
+    "n": 40,
+    "matched_words": 40,
+    "matched_subwords": 40,
+    "methods": {
+      "word_overlap": {
+        "before": 0.6604166666666667,
+        "after": 0.6604166666666667,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 40,
+        "better": 0,
+        "initial_full": 18,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.7104166666666666,
+        "after": 0.7104166666666666,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 40,
+        "better": 0,
+        "initial_full": 21,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.7458333333333333,
+        "after": 0.7395833333333333,
+        "delta_pp": -0.625,
+        "ci_pp": [
+          -1.875,
+          0.0
+        ],
+        "worse": 1,
+        "tie": 39,
+        "better": 0,
+        "initial_full": 22,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "finetuned_sbert": {
+        "before": 0.85,
+        "after": 0.85,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 40,
+        "better": 0,
+        "initial_full": 27,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      }
+    },
+    "ft_vs_pre_pp": 0.625,
+    "ft_vs_pre_ci": [
+      0.0,
+      1.875
+    ]
+  },
+  "natural_hey": {
+    "n": 52,
+    "matched_words": 0,
+    "matched_subwords": 0,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5705128205128205,
+        "after": 0.5705128205128205,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 52,
+        "better": 0,
+        "initial_full": 21,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.594551282051282,
+        "after": 0.594551282051282,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 52,
+        "better": 0,
+        "initial_full": 21,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.7419871794871795,
+        "after": 0.7227564102564104,
+        "delta_pp": -1.9230769230769231,
+        "ci_pp": [
+          -4.8076923076923075,
+          0.0
+        ],
+        "worse": 2,
+        "tie": 50,
+        "better": 0,
+        "initial_full": 30,
+        "failed_full": 2,
+        "conditional_failure": 0.06666666666666667
+      },
+      "finetuned_sbert": {
+        "before": 0.8701923076923077,
+        "after": 0.8766025641025641,
+        "delta_pp": 0.641025641025641,
+        "ci_pp": [
+          0.0,
+          1.923076923076923
+        ],
+        "worse": 0,
+        "tie": 51,
+        "better": 1,
+        "initial_full": 39,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      }
+    },
+    "ft_vs_pre_pp": 2.564102564102564,
+    "ft_vs_pre_ci": [
+      0.0,
+      5.769230769230769
+    ]
+  },
+  "entity_drop": {
+    "n": 40,
+    "matched_words": 0,
+    "matched_subwords": 0,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5645833333333333,
+        "after": 0.4979166666666666,
+        "delta_pp": -6.666666666666666,
+        "ci_pp": [
+          -13.333333333333332,
+          -1.6666666666666665
+        ],
+        "worse": 5,
+        "tie": 35,
+        "better": 0,
+        "initial_full": 15,
+        "failed_full": 1,
+        "conditional_failure": 0.06666666666666667
+      },
+      "bm25": {
+        "before": 0.6229166666666666,
+        "after": 0.5354166666666667,
+        "delta_pp": -8.75,
+        "ci_pp": [
+          -17.083333333333332,
+          -1.6666666666666667
+        ],
+        "worse": 5,
+        "tie": 35,
+        "better": 0,
+        "initial_full": 18,
+        "failed_full": 3,
+        "conditional_failure": 0.16666666666666666
+      },
+      "pretrained_sbert": {
+        "before": 0.7604166666666666,
+        "after": 0.6291666666666667,
+        "delta_pp": -13.125,
+        "ci_pp": [
+          -21.666666666666664,
+          -5.833333333333331
+        ],
+        "worse": 10,
+        "tie": 30,
+        "better": 0,
+        "initial_full": 25,
+        "failed_full": 5,
+        "conditional_failure": 0.2
+      },
+      "finetuned_sbert": {
+        "before": 0.95,
+        "after": 0.7833333333333333,
+        "delta_pp": -16.666666666666664,
+        "ci_pp": [
+          -25.0,
+          -9.166666666666666
+        ],
+        "worse": 13,
+        "tie": 27,
+        "better": 0,
+        "initial_full": 35,
+        "failed_full": 11,
+        "conditional_failure": 0.3142857142857143
+      }
+    },
+    "ft_vs_pre_pp": -3.5416666666666643,
+    "ft_vs_pre_ci": [
+      -14.583333333333332,
+      7.916666666666668
+    ]
+  },
+  "entity_length_match": {
+    "n": 40,
+    "matched_words": 40,
+    "matched_subwords": 0,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5645833333333333,
+        "after": 0.4979166666666666,
+        "delta_pp": -6.666666666666666,
+        "ci_pp": [
+          -13.333333333333332,
+          -1.25
+        ],
+        "worse": 5,
+        "tie": 35,
+        "better": 0,
+        "initial_full": 15,
+        "failed_full": 1,
+        "conditional_failure": 0.06666666666666667
+      },
+      "bm25": {
+        "before": 0.6229166666666666,
+        "after": 0.5229166666666666,
+        "delta_pp": -10.0,
+        "ci_pp": [
+          -18.333333333333336,
+          -2.9166666666666665
+        ],
+        "worse": 6,
+        "tie": 34,
+        "better": 0,
+        "initial_full": 18,
+        "failed_full": 3,
+        "conditional_failure": 0.16666666666666666
+      },
+      "pretrained_sbert": {
+        "before": 0.7604166666666666,
+        "after": 0.65,
+        "delta_pp": -11.041666666666666,
+        "ci_pp": [
+          -19.375,
+          -4.166666666666666
+        ],
+        "worse": 8,
+        "tie": 32,
+        "better": 0,
+        "initial_full": 25,
+        "failed_full": 4,
+        "conditional_failure": 0.16
+      },
+      "finetuned_sbert": {
+        "before": 0.95,
+        "after": 0.7458333333333333,
+        "delta_pp": -20.416666666666664,
+        "ci_pp": [
+          -29.593749999999993,
+          -11.666666666666668
+        ],
+        "worse": 15,
+        "tie": 25,
+        "better": 0,
+        "initial_full": 35,
+        "failed_full": 12,
+        "conditional_failure": 0.34285714285714286
+      }
+    },
+    "ft_vs_pre_pp": -9.374999999999998,
+    "ft_vs_pre_ci": [
+      -19.583333333333336,
+      1.0416666666666679
+    ]
+  },
+  "entity_preface_drop": {
+    "n": 40,
+    "matched_words": 0,
+    "matched_subwords": 0,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5520833333333333,
+        "after": 0.5645833333333333,
+        "delta_pp": 1.25,
+        "ci_pp": [
+          0.0,
+          3.75
+        ],
+        "worse": 0,
+        "tie": 39,
+        "better": 1,
+        "initial_full": 15,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.6104166666666666,
+        "after": 0.6229166666666666,
+        "delta_pp": 1.25,
+        "ci_pp": [
+          0.0,
+          3.75
+        ],
+        "worse": 0,
+        "tie": 39,
+        "better": 1,
+        "initial_full": 18,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.7520833333333333,
+        "after": 0.7604166666666666,
+        "delta_pp": 0.8333333333333334,
+        "ci_pp": [
+          0.0,
+          2.5
+        ],
+        "worse": 0,
+        "tie": 39,
+        "better": 1,
+        "initial_full": 24,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "finetuned_sbert": {
+        "before": 0.9375,
+        "after": 0.95,
+        "delta_pp": 1.25,
+        "ci_pp": [
+          0.0,
+          3.75
+        ],
+        "worse": 0,
+        "tie": 39,
+        "better": 1,
+        "initial_full": 35,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      }
+    },
+    "ft_vs_pre_pp": 0.41666666666666663,
+    "ft_vs_pre_ci": [
+      -2.5,
+      3.75
+    ]
+  },
+  "entity_generic": {
+    "n": 40,
+    "matched_words": 40,
+    "matched_subwords": 40,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5645833333333333,
+        "after": 0.4979166666666666,
+        "delta_pp": -6.666666666666666,
+        "ci_pp": [
+          -13.333333333333332,
+          -1.6666666666666665
+        ],
+        "worse": 5,
+        "tie": 35,
+        "better": 0,
+        "initial_full": 15,
+        "failed_full": 1,
+        "conditional_failure": 0.06666666666666667
+      },
+      "bm25": {
+        "before": 0.6229166666666666,
+        "after": 0.5354166666666667,
+        "delta_pp": -8.75,
+        "ci_pp": [
+          -17.083333333333332,
+          -1.6666666666666667
+        ],
+        "worse": 5,
+        "tie": 35,
+        "better": 0,
+        "initial_full": 18,
+        "failed_full": 3,
+        "conditional_failure": 0.16666666666666666
+      },
+      "pretrained_sbert": {
+        "before": 0.7604166666666666,
+        "after": 0.69375,
+        "delta_pp": -6.666666666666667,
+        "ci_pp": [
+          -13.75,
+          -0.8333333333333333
+        ],
+        "worse": 6,
+        "tie": 33,
+        "better": 1,
+        "initial_full": 25,
+        "failed_full": 3,
+        "conditional_failure": 0.12
+      },
+      "finetuned_sbert": {
+        "before": 0.95,
+        "after": 0.8708333333333332,
+        "delta_pp": -7.916666666666667,
+        "ci_pp": [
+          -14.583333333333332,
+          -2.5
+        ],
+        "worse": 6,
+        "tie": 34,
+        "better": 0,
+        "initial_full": 35,
+        "failed_full": 5,
+        "conditional_failure": 0.14285714285714285
+      }
+    },
+    "ft_vs_pre_pp": -1.25,
+    "ft_vs_pre_ci": [
+      -10.833333333333332,
+      8.333333333333332
+    ]
+  },
+  "casual_restore": {
+    "n": 7,
+    "matched_words": 0,
+    "matched_subwords": 0,
+    "methods": {
+      "word_overlap": {
+        "before": 0.8571428571428571,
+        "after": 0.9523809523809523,
+        "delta_pp": 9.523809523809522,
+        "ci_pp": [
+          0.0,
+          28.571428571428566
+        ],
+        "worse": 0,
+        "tie": 6,
+        "better": 1,
+        "initial_full": 6,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.7142857142857143,
+        "after": 0.9047619047619048,
+        "delta_pp": 19.047619047619044,
+        "ci_pp": [
+          0.0,
+          47.61904761904761
+        ],
+        "worse": 0,
+        "tie": 5,
+        "better": 2,
+        "initial_full": 5,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.8095238095238094,
+        "after": 0.8095238095238094,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 7,
+        "better": 0,
+        "initial_full": 5,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "finetuned_sbert": {
+        "before": 0.9047619047619048,
+        "after": 1.0,
+        "delta_pp": 9.523809523809524,
+        "ci_pp": [
+          0.0,
+          28.571428571428573
+        ],
+        "worse": 0,
+        "tie": 6,
+        "better": 1,
+        "initial_full": 6,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      }
+    },
+    "ft_vs_pre_pp": 9.523809523809524,
+    "ft_vs_pre_ci": [
+      0.0,
+      28.571428571428573
+    ]
+  },
+  "noun": {
+    "n": 12,
+    "matched_words": 12,
+    "matched_subwords": 12,
+    "methods": {
+      "word_overlap": {
+        "before": 0.6319444444444444,
+        "after": 0.5902777777777778,
+        "delta_pp": -4.166666666666667,
+        "ci_pp": [
+          -12.5,
+          0.0
+        ],
+        "worse": 1,
+        "tie": 11,
+        "better": 0,
+        "initial_full": 6,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.548611111111111,
+        "after": 0.46527777777777773,
+        "delta_pp": -8.333333333333334,
+        "ci_pp": [
+          -25.0,
+          0.0
+        ],
+        "worse": 1,
+        "tie": 11,
+        "better": 0,
+        "initial_full": 5,
+        "failed_full": 1,
+        "conditional_failure": 0.2
+      },
+      "pretrained_sbert": {
+        "before": 0.6319444444444444,
+        "after": 0.5902777777777778,
+        "delta_pp": -4.166666666666667,
+        "ci_pp": [
+          -12.5,
+          0.0
+        ],
+        "worse": 1,
+        "tie": 11,
+        "better": 0,
+        "initial_full": 6,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "finetuned_sbert": {
+        "before": 0.9027777777777777,
+        "after": 0.8472222222222222,
+        "delta_pp": -5.5555555555555545,
+        "ci_pp": [
+          -13.888888888888886,
+          0.0
+        ],
+        "worse": 2,
+        "tie": 10,
+        "better": 0,
+        "initial_full": 9,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      }
+    },
+    "ft_vs_pre_pp": -1.3888888888888875,
+    "ft_vs_pre_ci": [
+      -11.111111111111109,
+      9.722222222222223
+    ]
+  },
+  "noun_vs_generic": {
+    "n": 12,
+    "matched_words": 12,
+    "matched_subwords": 12,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5902777777777778,
+        "after": 0.5902777777777778,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 12,
+        "better": 0,
+        "initial_full": 6,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.46527777777777773,
+        "after": 0.46527777777777773,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 12,
+        "better": 0,
+        "initial_full": 4,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.5902777777777778,
+        "after": 0.5902777777777778,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          -8.333333333333332,
+          8.333333333333332
+        ],
+        "worse": 1,
+        "tie": 10,
+        "better": 1,
+        "initial_full": 6,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "finetuned_sbert": {
+        "before": 0.8472222222222222,
+        "after": 0.8472222222222222,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          -8.333333333333332,
+          8.333333333333332
+        ],
+        "worse": 1,
+        "tie": 10,
+        "better": 1,
+        "initial_full": 9,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      }
+    },
+    "ft_vs_pre_pp": 0.0,
+    "ft_vs_pre_ci": [
+      -16.666666666666664,
+      16.666666666666664
+    ]
+  },
+  "noun_vs_drop": {
+    "n": 12,
+    "matched_words": 0,
+    "matched_subwords": 0,
+    "methods": {
+      "word_overlap": {
+        "before": 0.5902777777777778,
+        "after": 0.5902777777777778,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 12,
+        "better": 0,
+        "initial_full": 6,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.46527777777777773,
+        "after": 0.46527777777777773,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 12,
+        "better": 0,
+        "initial_full": 4,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.5902777777777778,
+        "after": 0.5416666666666666,
+        "delta_pp": -4.861111111111111,
+        "ci_pp": [
+          -11.805555555555555,
+          0.0
+        ],
+        "worse": 2,
+        "tie": 10,
+        "better": 0,
+        "initial_full": 6,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "finetuned_sbert": {
+        "before": 0.8472222222222222,
+        "after": 0.7638888888888888,
+        "delta_pp": -8.333333333333334,
+        "ci_pp": [
+          -20.833333333333332,
+          0.0
+        ],
+        "worse": 2,
+        "tie": 10,
+        "better": 0,
+        "initial_full": 9,
+        "failed_full": 2,
+        "conditional_failure": 0.2222222222222222
+      }
+    },
+    "ft_vs_pre_pp": -3.472222222222223,
+    "ft_vs_pre_ci": [
+      -16.666666666666668,
+      9.027777777777775
+    ]
+  },
+  "relation": {
+    "n": 40,
+    "matched_words": 40,
+    "matched_subwords": 40,
+    "methods": {
+      "word_overlap": {
+        "before": 0.47041666666666665,
+        "after": 0.46208333333333335,
+        "delta_pp": -0.8333333333333333,
+        "ci_pp": [
+          -2.4999999999999996,
+          0.0
+        ],
+        "worse": 1,
+        "tie": 39,
+        "better": 0,
+        "initial_full": 8,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "bm25": {
+        "before": 0.5370833333333334,
+        "after": 0.5370833333333334,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 40,
+        "better": 0,
+        "initial_full": 10,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "pretrained_sbert": {
+        "before": 0.5879166666666666,
+        "after": 0.6004166666666666,
+        "delta_pp": 1.25,
+        "ci_pp": [
+          0.0,
+          3.75
+        ],
+        "worse": 0,
+        "tie": 39,
+        "better": 1,
+        "initial_full": 10,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      },
+      "finetuned_sbert": {
+        "before": 0.8645833333333333,
+        "after": 0.8645833333333333,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ],
+        "worse": 0,
+        "tie": 40,
+        "better": 0,
+        "initial_full": 28,
+        "failed_full": 0,
+        "conditional_failure": 0.0
+      }
+    },
+    "ft_vs_pre_pp": -1.25,
+    "ft_vs_pre_ci": [
+      -3.75,
+      0.0
+    ]
+  }
+}
