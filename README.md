@@ -96,12 +96,52 @@ For example, fine-tuned SBERT drops from 90.54% to 70.84% for the paired short-a
 
 All four methods were rerun on the same saved [schema snapshot](results/unified/schema_snapshot.json.gz), containing table and column names for 416 schemas. The [full predictions](results/unified/predictions.jsonl.gz) contain 57,764 question-variant records per method, including top-ten table names and scores. Inputs come from the previously processed test cohort; this is an exploratory rerun, not an untouched test. The parser has a heuristic fallback and input labels can be imperfect. See the [unified run details](experiments/sqale-training/unified/README.md) and [four inspected error cases](results/unified/ERROR_ANALYSIS.md). Earlier non-unified results are retained for history and should not be mixed with this table.
 
-### Verbose vs. Casual Question Wording Analysis
+### Verbose vs. Casual: what changed in the questions?
 
-Across 7,020 matched pairs, Casual questions averaged 34.38 tokens and Verbose questions averaged 33.26. Casual questions shared fewer distinct tokens with table and column names on average (5.44 vs. 6.64). Fine-tuned SBERT's table Recall@5 fell from 90.54% to 87.37%. The controlled edits are exploratory and await independent human review.
+In the **same 7,020 questions across 416 schemas**, Casual questions were slightly longer on average but shared fewer distinct tokens with table and column names. Fine-tuned SBERT's mean Recall@5 decreased from 90.54% to 87.37%.
 
-- [Question length, lexical overlap and examples](results/unified/verbose_casual/WORDING.md)
-- [Controlled edits on 120 questions and results for all four methods](results/unified/verbose_casual/README.md)
+| Original question variant | Mean tokens | Mean distinct tokens matching schema names | Mean distinct tokens matching reference-table names or columns | Fine-tuned Recall@5 |
+| --- | ---: | ---: | ---: | ---: |
+| Verbose | 33.26 | 6.64 | 3.81 | 90.54% |
+| Casual | 34.38 | 5.44 | 3.09 | 87.37% |
+| Spelling / grammar mistakes | 32.66 | 6.01 | 3.44 | 88.09% |
+| Short, ambiguous | 14.09 | 2.67 | 1.34 | 70.84% |
+
+Matches are exact lexical-token overlaps, not a measure of semantic similarity. The reference-table vocabulary uses the SQL answer for analysis only; it is not a model input. For fine-tuned SBERT, the Casual variant had lower recall on 645 questions, the same recall on 6,183, and higher recall on 192. These original variants can change vocabulary, register, length, and information together, so the association does not establish a cause.
+
+### Exploratory single-edit results
+
+The following results start from one reference question per example and change one phrase. They report the fine-tuned SBERT change in Recall@5, in percentage points. Sample sizes differ by edit type; these estimates should not be mixed with the crossed analysis below.
+
+| Single edit | Questions | Recall@5 change |
+| --- | ---: | ---: |
+| Greeting: Hello → Hey | 120 | −0.42 |
+| Replace the request verb | 120 | −0.42 |
+| Replace an entity noun with a near-synonym | 12 | −5.56 |
+| Rephrase a relation | 40 | 0.00 |
+| Rephrase a threshold | 40 | +1.25 |
+| Remove “For this task,” | 120 | +0.83 |
+| Generalize an entity noun | 40 | −7.92 |
+| Remove the three-word entity description | 40 | −16.67 |
+
+These are selected sentence patterns, and the edits have not yet undergone independent human review. A zero change in Recall@5 does not mean rankings or understanding were unchanged. Intervals and results for the other methods are in the [single-edit report](results/unified/verbose_casual/README.md#3-what-happens-when-we-edit-one-phrase-in-the-source-sentence).
+
+### Exploratory controlled edits
+
+A follow-up selected **120 questions from 120 schemas** for targeted edits. In a crossed comparison on the 40 entity-pattern questions, each question had eight combinations of greeting, request verb, and whether the entity description was present. The table reports average change in Recall@5 from removing the entity description, holding the other two factors fixed and averaging over their settings.
+
+| Method | Entity-description removal: change in Recall@5 |
+| --- | ---: |
+| Word overlap | −6.67 percentage points |
+| BM25 | −8.75 percentage points |
+| Pretrained SBERT | −9.58 percentage points |
+| Fine-tuned SBERT | −12.92 percentage points |
+
+This removal can make a question ambiguous, so a lower score may reflect missing information as well as retrieval behavior. These results apply to the selected patterns and do not estimate how much entity descriptions caused the original Verbose–Casual gap. The edits and alternative answers **still await independent human review**; the test split and several follow-up analyses were previously explored.
+
+- [Full wording analysis, definitions, and examples](results/unified/verbose_casual/WORDING.md)
+- [Controlled edits, intervals, and limitations](results/unified/verbose_casual/README.md)
+- [Human review protocol](results/unified/verbose_casual/REVIEW.md)
 - [Experiment code and reproduction guide](experiments/sqale-training/unified/verbose_casual/README.md)
 
 ## Repository guide
