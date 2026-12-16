@@ -109,6 +109,27 @@ In the **same 7,020 questions across 416 schemas**, Casual questions were slight
 
 Matches are exact lexical-token overlaps, not a measure of semantic similarity. The reference-table vocabulary uses the SQL answer for analysis only; it is not a model input. For fine-tuned SBERT, the Casual variant had lower recall on 645 questions, the same recall on 6,183, and higher recall on 192. These original variants can change vocabulary, register, length, and information together, so the association does not establish a cause.
 
+#### Which wording changes accompanied lower recall?
+
+The 7,020 Verbose–Casual pairs were grouped by the change in the number of distinct question tokens exactly matching reference-table names or columns. For fine-tuned SBERT:
+
+| Change in reference-vocabulary matches | Question pairs | Mean Recall@5 change: Casual − Verbose |
+| --- | ---: | ---: |
+| Fewer matching tokens | 3,200 | −4.60 percentage points |
+| Same number of matching tokens | 3,499 | −1.97 percentage points |
+| More matching tokens | 321 | −2.02 percentage points |
+
+The groups have different starting scores and question types. The observation is an association, not evidence that the matching count alone caused the difference. Among equal-length pairs the fewer-match group also declined more; using a share of matching tokens instead of a count weakened the pattern. See the [full analysis and robustness checks](results/unified/verbose_casual/WORDING.md).
+
+One illustrative example asks for locations associated with the event named “Summer Conference Summit.” Its Casual version omits the word “event,” and fine-tuned SBERT retrieves one of three reference tables instead of three. In a separate edit of the Casual question, adding “event named” restores all three tables to the top five. This example motivates further investigation; it cannot estimate the general cause of the dataset-level gap. See [the example and stored rankings](results/unified/verbose_casual/example_E12.json).
+
+### Study workflow and review status
+
+1. Analyze 7,020 paired questions and measure length and lexical overlap.
+2. Use observed patterns and examples to motivate a hypothesis about entity cues.
+3. Test selected edits on 120 questions, then a crossed design on 40 questions with eight wording combinations each.
+4. **Pending:** have independent reviewers assess meaning preservation and distinguish insufficient information, retrieval failure, and uncertain cases. The [review protocol](results/unified/verbose_casual/REVIEW.md) and [review template](results/unified/verbose_casual/failure_review_template.csv) are prepared; reviewed scores and reviewer agreement have not yet been reported.
+
 ### Exploratory single-edit results
 
 The following results start from one reference question per example and change one phrase. They report the fine-tuned SBERT change in Recall@5, in percentage points. Sample sizes differ by edit type; these estimates should not be mixed with the crossed analysis below.
