@@ -44,15 +44,32 @@ S1-S10 mean Recall@5 (selected declines, not a prevalence sample):
 | Fine-tuned SBERT | 0.917 | 0.510 | 0.833 | 0.472 |
 
 ## Takeaways
-1. Spelling alone is enough to lower Recall@5, and the effect grows with the number of typos.
-   About 4 typos per question (25%) gives a drop the same size as the dataset variant.
-2. Where the typo lands matters far more than how many: typos on words that name a gold table
-   cost 16-22 pp, the same number elsewhere costs 1-2 pp.
-3. On S1-S10, the spelling-only edit reproduces almost all of the variant's drop for every model;
-   the rewording alone changes little. Exceptions: S1 (the drop comes from "viewed" -> "saw", not from
-   "then") and S8 (both edits hurt).
-4. Fine-tuned SBERT loses less than BM25/word overlap under the same typos (subword tokens partly
-   survive a typo), but it still loses 16 pp when the cue words are misspelled.
+
+1. Synthetic spelling errors reduce mean Recall@5 across the three
+   evaluated methods, and larger proportions of edited words are
+   associated with larger average declines. About 4 typos per question
+   (25%) gives a somewhat larger drop than the dataset variant
+   (-3.28 vs. -2.45 pp for fine-tuned SBERT).
+
+2. Spelling errors affecting table-name cues produce larger observed
+   declines (16-22 pp) than errors affecting other eligible words
+   (1-2 pp). In 202 of the 5,833 compared questions, there were too few
+   non-cue words to match the number of typos exactly.
+
+3. In the ten selected spelling/grammar cases, spelling-only edits
+   reproduce much of the observed decline. Exceptions are S1, where the
+   decline follows the rewording ("viewed" -> "saw"), and S8, where both
+   edits lower recall. Multiple wording changes limit attribution to
+   individual words.
+
+4. Fine-tuned SBERT has smaller declines than BM25 and word overlap
+   under the evaluated typo conditions, but it still loses 16 pp when
+   table-name cues are misspelled. The experiment does not establish
+   which model mechanisms explain these differences.
+
+These findings describe the evaluated questions and perturbations.
+Further controlled comparisons would help separate the contributions
+of spelling frequency, word choice, and linguistic context.
 
 ## Files
 - `run_spelling_only.py`: the script (`--repo`, `--review`, `--out`, optional `--pretrained`)
