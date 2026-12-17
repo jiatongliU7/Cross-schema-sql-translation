@@ -94,6 +94,21 @@ For each method, the table reports the change in mean per-question Recall@5 from
 
 For example, fine-tuned SBERT drops from 90.54% to 70.84% for the paired short-ambiguous questions, a decrease of 19.71 percentage points (rounding applies). These changes describe dataset variants; they do not establish that tone, length, or spelling alone caused the differences. Full results for all eight variants and the all-tables metric are in the [unified summary](results/unified/summary.csv); same-question comparisons and schema-cluster bootstrap intervals are in [paired results](results/unified/paired.csv).
 
+### Absolute performance and robustness
+
+Fine-tuned SBERT achieves higher absolute Recall@5 than pretrained SBERT across all five reported question variants. However, the fine-tuned model experiences larger declines in three of the four comparisons against verbose questions.
+
+| Question variant | Pretrained change (pp) | Fine-tuned change (pp) | Difference (pp) |
+|---|---:|---:|---:|
+| Casual | -1.76 | -3.17 | -1.41 |
+| Spelling/grammar | -2.55 | -2.45 | +0.10 |
+| Short high-level | -3.11 | -5.68 | -2.57 |
+| Short ambiguous | -14.92 | -19.71 | -4.78 |
+
+We calculate the difference by subtracting the pretrained change from the fine-tuned change using the unrounded values in [paired.csv](results/unified/paired.csv).
+
+These comparisons describe the behavior of the two evaluated checkpoints. Different baseline scores and the use of one checkpoint per model limit conclusions about the general effect of fine-tuning on robustness.
+
 All four methods were rerun on the same saved [schema snapshot](results/unified/schema_snapshot.json.gz), containing table and column names for 416 schemas. The [full predictions](results/unified/predictions.jsonl.gz) contain 57,764 question-variant records per method, including top-ten table names and scores. Inputs come from the previously processed test cohort; this is an exploratory rerun, not an untouched test. The parser has a heuristic fallback and input labels can be imperfect. See the [unified run details](experiments/sqale-training/unified/README.md) and [four inspected error cases](results/unified/ERROR_ANALYSIS.md). Earlier non-unified results are retained for history and should not be mixed with this table.
 
 ### Verbose vs. Casual: what changed in the questions?
