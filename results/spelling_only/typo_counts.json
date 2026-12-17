@@ -1,0 +1,22 @@
+{
+  "typo_1word": {
+    "questions": 6865,
+    "mean_words_changed": 1.0
+  },
+  "typo_25pct": {
+    "questions": 6865,
+    "mean_words_changed": 3.82
+  },
+  "typo_50pct": {
+    "questions": 6865,
+    "mean_words_changed": 7.63
+  },
+  "typo_cue": {
+    "questions": 5837,
+    "mean_words_changed": 3.93
+  },
+  "typo_noncue": {
+    "questions": 5833,
+    "mean_words_changed": 3.87
+  }
+}
